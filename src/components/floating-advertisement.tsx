@@ -11,10 +11,12 @@ export function FloatingAdvertisement({ ad }: { ad: PublicAnnouncement }) {
 
   return (
     <aside className="floating-advertisement" aria-label="Publicidad patrocinada">
-      <button className="floating-advertisement-close" type="button" aria-label="Cerrar publicidad" onClick={() => setOpen(false)}>
-        <X size={16} aria-hidden="true" />
-      </button>
-      <AdvertisementCard ad={ad} />
+      <div className="floating-advertisement-card">
+        <button className="floating-advertisement-close" type="button" aria-label="Cerrar publicidad" onClick={() => setOpen(false)}>
+          <X size={16} aria-hidden="true" />
+        </button>
+        <AdvertisementCard ad={ad} />
+      </div>
     </aside>
   );
 }

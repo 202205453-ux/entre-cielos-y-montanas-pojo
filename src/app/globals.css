@@ -176,16 +176,19 @@ img { object-fit: cover; }
 .section-top h1, .section-top h2, .page-intro h1 { font-family: var(--display); font-weight: 790; }
 
 .feed-controls { display: flex; flex-wrap: wrap; align-items: start; gap: 11px; justify-content: space-between; }
-.floating-advertisement { position: fixed; z-index: 25; right: clamp(18px, 2.6vw, 42px); bottom: clamp(18px, 3vw, 38px); width: min(342px, calc(100vw - 36px)); animation: floating-ad-in .55s cubic-bezier(.16, 1, .3, 1) both; filter: drop-shadow(0 18px 38px #001e1638); }
+.floating-advertisement { position: fixed; z-index: 25; inset: 0; display: grid; place-items: center; padding: 18px; pointer-events: none; animation: floating-ad-in .4s ease both; }
+.floating-advertisement::before { content: ""; position: absolute; inset: 0; background: #06241f4d; backdrop-filter: blur(2px); }
+.floating-advertisement-card { position: relative; width: min(310px, calc(100vw - 32px)); pointer-events: auto; filter: drop-shadow(0 18px 38px #001e1652); animation: floating-ad-card-in .48s cubic-bezier(.16, 1, .3, 1) both; }
 .floating-advertisement .advertisement-card,
 .floating-advertisement .advertisement-card:has(.advertisement-art) { grid-template-columns: minmax(0, 1fr); border-color: var(--accent-text); border-radius: 13px; }
-.floating-advertisement .advertisement-art { min-height: 128px; }
-.floating-advertisement .advertisement-copy { padding: 15px 17px 17px; }
-.floating-advertisement .advertisement-copy h2 { font-size: clamp(1.14rem, 1.7vw, 1.47rem); }
-.floating-advertisement .advertisement-message { font-size: .81rem; line-height: 1.45; }
-.floating-advertisement-close { position: absolute; z-index: 1; top: 8px; right: 8px; display: grid; place-items: center; width: 30px; height: 30px; padding: 0; border: 1px solid #ffffff80; border-radius: 50%; background: #102b21d9; color: #fff; transition: transform .18s ease, background .18s ease; }
+.floating-advertisement .advertisement-art { min-height: 105px; }
+.floating-advertisement .advertisement-copy { padding: 13px 15px 15px; }
+.floating-advertisement .advertisement-copy h2 { font-size: clamp(1.08rem, 1.7vw, 1.35rem); }
+.floating-advertisement .advertisement-message { font-size: .78rem; line-height: 1.42; }
+.floating-advertisement-close { position: absolute; z-index: 1; top: -11px; right: -11px; display: grid; place-items: center; width: 30px; height: 30px; padding: 0; border: 1px solid #ffffff80; border-radius: 50%; background: #102b21; color: #fff; transition: transform .18s ease, background .18s ease; }
 .floating-advertisement-close:hover { transform: scale(1.08); background: #102b21; }
-@keyframes floating-ad-in { from { opacity: 0; transform: translate3d(30px, 18px, 0) scale(.94); } to { opacity: 1; transform: none; } }
+@keyframes floating-ad-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes floating-ad-card-in { from { opacity: 0; transform: translateY(14px) scale(.92); } to { opacity: 1; transform: none; } }
 .category-filters { flex: 1 1 650px; display: flex; flex-wrap: wrap; gap: 7px; }
 .filter-chip { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border: 1px solid var(--line); border-radius: 30px; background: var(--surface); color: var(--ink); font-size: .8rem; font-weight: 700; transition: background .18s ease; }
 .filter-chip:hover { background: var(--surface-soft); }
@@ -545,9 +548,9 @@ a.advertisement-cta:hover { background: var(--action-hover); }
   .admin-header .admin-site-link { min-width: 39px; padding: 0; }
   .admin-site-link span { display: none; }
   .advertisement-card:not(.advertisement-sample):has(.advertisement-art) { grid-template-columns: minmax(0, 1fr); }
-  .floating-advertisement { right: 12px; bottom: 12px; left: 12px; width: auto; }
-  .floating-advertisement .advertisement-art { min-height: 105px; }
-  .floating-advertisement .advertisement-copy { padding: 13px 14px 14px; }
+  .floating-advertisement-card { width: min(282px, calc(100vw - 32px)); }
+  .floating-advertisement .advertisement-art { min-height: 90px; }
+  .floating-advertisement .advertisement-copy { padding: 12px 13px 13px; }
   .advertisement-sample .advertisement-copy { padding: 14px 10px 14px 14px; }
   .advertisement-sample .advertisement-cta { padding-inline: 9px; }
 }
