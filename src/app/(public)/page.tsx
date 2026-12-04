@@ -57,11 +57,13 @@ export default async function HomePage() {
           </section>}
         </div>
       </section>}
-      <Suspense fallback={null}><AnnouncementStrip placement="home" /></Suspense>
-      <section id="ultimas" className="feed-section">
-        <div className="section-top"><div><h2>Las noticias de Pojo</h2><p>Historias del territorio, su gente y sus proyectos.</p></div></div>
-        <NewsFeed articles={articles.map(summarizeNews)} />
-      </section>
+      <div className="home-news-layout">
+        <section id="ultimas" className="feed-section">
+          <div className="section-top"><div><h2>Las noticias de Pojo</h2><p>Historias del territorio, su gente y sus proyectos.</p></div></div>
+          <NewsFeed articles={articles.map(summarizeNews)} />
+        </section>
+        <Suspense fallback={null}><AnnouncementStrip placement="home" variant="rail" /></Suspense>
+      </div>
     </main>
   );
 }

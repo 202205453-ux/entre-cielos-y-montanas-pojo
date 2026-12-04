@@ -22,12 +22,12 @@ const sampleAds = [
   },
 ] as const;
 
-export async function AnnouncementStrip({ placement }: { placement: Announcement["placement"] }) {
+export async function AnnouncementStrip({ placement, variant = "strip" }: { placement: Announcement["placement"]; variant?: "strip" | "rail" }) {
   const announcements = await getAnnouncements(placement);
   if (!announcements.length && placement === "article") return null;
 
   return (
-    <aside className={`announcement-strip announcement-strip-${placement}`} aria-label={announcements.length ? "Publicidad" : "Publicidad de muestra"}>
+    <aside className={`announcement-strip announcement-strip-${placement}${variant === "rail" ? " announcement-rail" : ""}`} aria-label={announcements.length ? "Publicidad" : "Publicidad de muestra"}>
       {announcements.length ? announcements.map((ad) => <AdvertisementCard key={ad.id} ad={ad} />) :
         sampleAds.map((ad) => <AdvertisementCard key={ad.sample} ad={ad} sample={ad.sample} />)}
     </aside>
