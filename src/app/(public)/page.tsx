@@ -4,6 +4,7 @@ import { Suspense } from "react";
 import { ArrowDown, ArrowUpRight, Clock3 } from "lucide-react";
 import { NewsFeed } from "@/components/news-feed";
 import { AnnouncementStrip } from "@/components/announcement-strip";
+import { FloatingAdvertisementSlot } from "@/components/floating-advertisement-slot";
 import { getFeaturedNews, getNews, summarizeNews } from "@/lib/news";
 import { articleHeadline } from "@/lib/edition";
 
@@ -64,6 +65,7 @@ export default async function HomePage() {
         </section>
         <Suspense fallback={null}><AnnouncementStrip placement="home" variant="rail" /></Suspense>
       </div>
+      <Suspense fallback={null}><FloatingAdvertisementSlot /></Suspense>
     </main>
   );
 }

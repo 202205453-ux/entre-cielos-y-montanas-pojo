@@ -4,6 +4,7 @@ import type { Database } from "@/types/database";
 import { editorialPhotoUrl } from "@/lib/editorial-photo";
 
 export type Announcement = Database["public"]["Tables"]["announcements"]["Row"];
+export type PublicAnnouncement = Pick<Announcement, "id" | "title" | "message" | "link_url" | "link_label" | "image_path" | "image_alt">;
 
 export function safeAnnouncementLink(value: string | null) {
   if (!value || /[\\\u0000-\u0020\u007f]/.test(value)) return null;
@@ -12,14 +13,14 @@ export function safeAnnouncementLink(value: string | null) {
   return url?.protocol === "https:" && !url.username && !url.password ? url.href : null;
 }
 
-export async function getAnnouncements(placement: Announcement["placement"]) {
+export async function getAnnouncements(placement: Announcement["placement"]): Promise<PublicAnnouncement[]> {
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
   const key = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
   if (!url || !key) return [];
   return readAnnouncements(url, key, placement);
 }
 
-async function readAnnouncements(url: string, key: string, placement: Announcement["placement"]) {
+async function readAnnouncements(url: string, key: string, placement: Announcement["placement"]): Promise<PublicAnnouncement[]> {
   "use cache";
   cacheLife("minutes");
   cacheTag("anuncios");
