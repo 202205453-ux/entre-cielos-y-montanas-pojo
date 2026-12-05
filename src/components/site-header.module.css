@@ -1,0 +1,219 @@
+.header {
+  border-top: 4px solid var(--sansi-red);
+  background: var(--surface);
+}
+
+.utility {
+  border-bottom: 1px solid var(--line);
+  background: var(--surface-soft);
+}
+
+.utilityInner, .dateline, .location, .actions, .tool {
+  display: flex;
+  align-items: center;
+}
+
+.utilityInner {
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 46px;
+}
+
+.dateline {
+  flex-wrap: wrap;
+  gap: 2px 18px;
+  color: var(--muted);
+  font-size: .75rem;
+  font-weight: 650;
+}
+
+.location {
+  gap: 6px;
+}
+
+.location svg {
+  color: var(--accent-text);
+  flex-shrink: 0;
+}
+
+.actions {
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.tool {
+  justify-content: center;
+  gap: 7px;
+  min-width: 40px;
+  min-height: 42px;
+  padding-inline: 8px;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--ink);
+  font-size: .78rem;
+  font-weight: 750;
+}
+
+.tool:hover, .tool[aria-current] {
+  color: var(--accent-text);
+}
+
+.account {
+  max-width: 155px;
+}
+
+.account span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.account svg {
+  flex-shrink: 0;
+}
+
+.masthead {
+  display: grid;
+  grid-template-columns: clamp(40px, 12vw, 90px) minmax(0, auto) clamp(40px, 12vw, 90px);
+  align-items: center;
+  justify-content: center;
+  justify-items: center;
+  column-gap: clamp(8px, 5vw, 82px);
+  padding: 22px 14px 25px;
+}
+
+.institutionLogo {
+  width: auto;
+  height: clamp(43px, 8vw, 81px);
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.brand {
+  text-align: center;
+}
+
+.mastheadTitle, .brandLink {
+  display: block;
+  color: var(--newspaper-ink);
+  font: 750 clamp(2.55rem, 9vw, 6.25rem)/.97 var(--serif);
+  letter-spacing: -.075em;
+  white-space: nowrap;
+}
+
+.mastheadTitle::after {
+  display: block;
+  width: clamp(40px, 8vw, 102px);
+  height: 3px;
+  margin: 9px auto 0;
+  background: linear-gradient(to right, var(--sansi-red) 68%, var(--sansi-blue) 68%);
+  content: "";
+}
+
+.titleLetter {
+  display: inline-block;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :global(body:has(.startup-loader-done)) .titleLetter {
+    animation: masthead-letter-in .54s cubic-bezier(.18, .75, .26, 1) backwards;
+  }
+
+  :global(body:has(.startup-loader-done)) .mastheadTitle::after {
+    transform-origin: left center;
+    animation: masthead-rule-in .45s ease-out .37s backwards;
+  }
+
+  @keyframes masthead-letter-in {
+    from {
+      opacity: 0;
+      transform: translateY(.22em) perspective(8em) rotateX(-42deg);
+    }
+  }
+
+  @keyframes masthead-rule-in {
+    from { transform: scaleX(0); }
+  }
+}
+
+.brand p {
+  margin-top: 10px;
+  color: var(--accent-text);
+  font-size: clamp(.58rem, 1.45vw, .76rem);
+  font-weight: 820;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.compact {
+  padding-block: 11px;
+  column-gap: clamp(6px, 3vw, 34px);
+}
+
+.compact .institutionLogo {
+  height: 43px;
+}
+
+.compact .brandLink {
+  font-size: clamp(2rem, 6vw, 3rem);
+}
+
+.navigationBar {
+  background: var(--newspaper-navy);
+  color: #fff;
+}
+
+.navigation {
+  display: flex;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #7685a2 var(--newspaper-navy);
+}
+
+.navigation a {
+  display: inline-flex;
+  flex: 1 0 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 45px;
+  padding: 7px clamp(9px, 1.18vw, 18px);
+  border-bottom: 3px solid transparent;
+  color: #fff;
+  font-size: .82rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.navigation a:focus-visible {
+  outline-color: #fff;
+  outline-offset: -5px;
+}
+
+.navigation a:hover, .navigation a[aria-current] {
+  border-color: #ff677d;
+  background: #ffffff13;
+}
+
+.editionLink {
+  background: #ffffff10;
+}
+
+@media (max-width: 620px) {
+  .dateline time, .tool span {
+    display: none;
+  }
+
+  .tool {
+    min-width: 36px;
+    padding-inline: 5px;
+  }
+
+  .location { font-size: .68rem; }
+  .location svg { display: none; }
+  .masthead { padding-block: 19px; }
+  .compact { padding-block: 9px; }
+  .brand p { letter-spacing: .075em; }
+  .navigation { width: 100%; padding-inline: 9px; }
+}

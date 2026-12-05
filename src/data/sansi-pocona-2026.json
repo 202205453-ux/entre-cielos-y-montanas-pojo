@@ -1,0 +1,1484 @@
+{
+  "edition": {
+    "title": "La Sansi en Pocona · 120 años",
+    "slug": "la-sansi-en-pocona-120-anos-2026",
+    "issue_number": null,
+    "subtitle": "Historia, patrimonio, producción y vida comunitaria del Cono Sur",
+    "locality": "Pocona, Cochabamba · Bolivia",
+    "issue_date": "2026-11-22",
+    "page_count": 18,
+    "editorial_credits": [],
+    "cover_image_path": "/images/pocona/page-01-x4127.webp",
+    "cover_image_alt": "Imagen de Pocona en la edición La Sansi, página 1."
+  },
+  "categories": [
+    {
+      "name": "Editorial",
+      "slug": "editorial",
+      "description": "La mirada institucional y el futuro de Pocona.",
+      "sort_order": 1
+    },
+    {
+      "name": "Opinión",
+      "slug": "opinion",
+      "description": "Análisis y voces del Cono Sur.",
+      "sort_order": 2
+    },
+    {
+      "name": "Historia",
+      "slug": "historia",
+      "description": "Memoria, identidad y patrimonio de Pocona.",
+      "sort_order": 3
+    },
+    {
+      "name": "Patrimonio",
+      "slug": "patrimonio",
+      "description": "Incallajta, arquitectura y legado cultural.",
+      "sort_order": 4
+    },
+    {
+      "name": "Producción",
+      "slug": "produccion",
+      "description": "Agricultura, mercados y economía local.",
+      "sort_order": 5
+    },
+    {
+      "name": "Cultura",
+      "slug": "cultura",
+      "description": "Tradiciones, celebraciones y comunidad.",
+      "sort_order": 6
+    },
+    {
+      "name": "Servicios",
+      "slug": "servicios",
+      "description": "Salud, educación y vida cotidiana.",
+      "sort_order": 7
+    },
+    {
+      "name": "Territorio",
+      "slug": "territorio",
+      "description": "Los cinco distritos y sus desafíos.",
+      "sort_order": 8
+    },
+    {
+      "name": "Juventud",
+      "slug": "juventud",
+      "description": "Nuevas generaciones y oportunidades.",
+      "sort_order": 9
+    }
+  ],
+  "author": {
+    "display_name": "Redacción La Sansi",
+    "slug": "redaccion-la-sansi"
+  },
+  "articles": [
+    {
+      "id": 1,
+      "slug": "salutacion-oficial-de-la-alcaldia-compromiso-de-unidad-y-desarrollo-para-pocona-en-sus-120-anos",
+      "title": "Salutación oficial de la Alcaldía: compromiso de unidad y desarrollo para Pocona en sus 120 años",
+      "subtitle": null,
+      "excerpt": "El mensaje municipal conmemora la creación de Pocona y convoca a sus familias y comunidades a construir un futuro compartido.",
+      "category": "editorial",
+      "category_name": "Editorial",
+      "format": "editorial",
+      "language": "es",
+      "page_start": 2,
+      "page_end": 2,
+      "display_order": 1,
+      "is_featured": false,
+      "published_at": "2026-11-22T12:00:00-04:00",
+      "date": "Noviembre de 2026",
+      "date_time": "2026-11-22",
+      "reading_time": 3,
+      "image": "/images/pocona/page-02-x7.webp",
+      "image_alt": "Imagen de Pocona en la edición La Sansi, página 2.",
+      "image_credit": "La Sansi · Comunicación Social UMSS · 2026",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Salutación oficial de la Alcaldía: compromiso de unidad y desarrollo para Pocona en sus 120 años El alcalde Lic. Cupertino Montaño Olivera dirige un mensaje a la población con motivo del aniversario del 22 de noviembre. — La autoridad ratifica el trabajo transparente y convoca a la unidad de los distritos y familias del municipio. Con motivo de la conmemoración de los 120 años de creación del Municipio de Pocona este 22 de noviembre de 2026, el alcalde municipal, Lic."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cupertino Montaño Olivera, hizo llegar un mensaje oficial de salutación dirigido a todas las familias, comunidades y organizaciones de la jurisdicción, destacando el esfuerzo cotidiano de los habitantes en favor del desarrollo histórico, productivo, cultural y turístico del territorio. Memoria de 1906 y compromiso de gestión En su pronunciamiento institucional, la máxima autoridad ejecutiva recordó la trascendencia histórica del 22 de noviembre de 1906 —fecha vinculada al reconocimiento oficial de la sección municipal—, subrayando el valor cívico de celebrar ciento veinte años de vida institucional."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asimismo, el alcalde reafirmó ante la población su compromiso de sostener una gestión municipal eficiente, honesta, transparente y responsable, orientada a responder a las demandas de niñas, niños, jóvenes, madres y padres de familia de las distintas comunidades. Trabajo en equipo por las nuevas generaciones ANIVERSARIO MUNICIPAL • 120 AÑOS DE POCONA (1906–2026) Lic. Cupertino Montaño Olivera, alcalde de Pocona. - Foto: Archivo GAM Pocona."
+        },
+        {
+          "type": "paragraph",
+          "text": "De cara a la presente gestión conmemorativa, Montaño Olivera expresó su augurio de consolidar un trabajo articulado en equipo, con la mirada puesta en generar mejores condiciones de vida para las hijas e hijos del municipio, a fin de que sean protagonistas del cambio y del desarrollo futuro de Pocona. El mensaje oficial concluye con un llamado directo a la cohesión social de todas las pocoñeñas y pocoñeños bajo una premisa central: la unidad como camino indispensable para el progreso del municipio. GABINETE EJECUTIVO MUNICIPAL DE POCONA Alcalde Municipal Lic."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cupertino Montaño Olivera Secretario General Ing. José Ruben Coria García Asesor Legal Rolando Laime Montaño Director Administrativo Financiero Lic. Esequiel Rosas Terceros Director de Obras Públicas Arq. Faddy Anaya Quiroga Director de Desarrollo Productivo y Medio Ambiente Ing. Romer Alejandro Paiti Balda Director de Desarrollo Humano, Cultura y Turismo Lic. Wilber Cano Franco Coordinación General Dirección de Desarrollo Humano, Cultura y Turismo Sede Administrativa Mercado Monte Puncu — Pocona, Cochabamba, Bolivia Contacto Institucional Teléfono: 4413-6319 | Correo: gobiernoautonomo.12@gmail.com Fuente oficial: Documento institucional PRESENTACION.docx — Gobierno Autónomo Municipal de Pocona."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cumplir ciento veinte años de vida municipal —desde la promulgación de la Ley del 22 de noviembre de 1906 durante el gobierno de Ismael Montes— representa para Pocona mucho más que una fecha en el calendario cívico de Cochabamba. Es la oportunidad de mirar en perspectiva un territorio donde conviven el legado histórico de Incallajta, el recuerdo de la gesta independentista de 1812, la identidad rural de sus comunidades y el empuje cotidiano de familias que sostienen la economía agrícola desde distintas alturas ecológicas."
+        },
+        {
+          "type": "paragraph",
+          "text": "A lo largo de estas páginas conmemorativas se dibuja un municipio con vocación productiva evidente pero con retos estructurales que exigen atención sostenida. Mientras en Incallajta la frutilla abre ingresos semanales hacia mercados urbanos, en Chulchungani la transformación industrial de la papa marca una ruta de valor agregado y en Conda Baja los huertos de manzana y las ferias locales sostienen el intercambio directo, persiste una brecha entre el esfuerzo individual del productor y el respaldo institucional que necesita para consolidarse. El desafío del presente aniversario alcanza también a la propia institucionalidad municipal."
+        },
+        {
+          "type": "paragraph",
+          "text": "A ciento veinte años de su creación como sección municipal, Pocona arrastra desde noviembre de 2022 una singularidad administrativa: el funcionamiento descentralizado de su Ejecutivo desde Monte Punku, sobre la carretera antigua a Santa Cruz, lejos de su capital histórica. Integrar efectivamente al territorio exige superar distancias administrativas, garantizar estabilidad en las subalcaldías, mantener los caminos vecinales y dotar de insumos y condiciones dignas a una red de salud que atiende a cerca de doce mil habitantes."
+        },
+        {
+          "type": "paragraph",
+          "text": "Honrar los ciento veinte años de Pocona implica asumir que su mayor patrimonio no reside únicamente en sus monumentos o paisajes, sino en la capacidad de su gente para trabajar el surco y sostener comunidad. Convertir esa fuerza cotidiana en desarrollo duradero y presencia estatal equilibrada es la tarea ineludible que define el rumbo del municipio hacia su próximo siglo. EDITORIAL"
+        }
+      ],
+      "media": []
+    },
+    {
+      "id": 2,
+      "slug": "del-surco-a-la-industria-la-estrategia-municipal-para-convertir-a-pocona-en-polo-fruticola-y-agroindustrial",
+      "title": "Del surco a la industria: la estrategia municipal para convertir a Pocona en polo frutícola y agroindustrial",
+      "subtitle": null,
+      "excerpt": "Ferias directas, transformación de la papa y riego tecnificado forman parte de la agenda productiva del municipio.",
+      "category": "produccion",
+      "category_name": "Producción",
+      "format": "reportage",
+      "language": "es",
+      "page_start": 3,
+      "page_end": 3,
+      "display_order": 2,
+      "is_featured": false,
+      "published_at": "2026-11-22T12:00:00-04:00",
+      "date": "Noviembre de 2026",
+      "date_time": "2026-11-22",
+      "reading_time": 5,
+      "image": "/images/pocona/page-03-x16.webp",
+      "image_alt": "Imagen de Pocona en la edición La Sansi, página 3.",
+      "image_credit": "La Sansi · Comunicación Social UMSS · 2026",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "“DEL SURCO A LA INDUSTRIA: LA ESTRATEGIA MUNICIPAL PARA ELIMINAR INTERMEDIARIOS Y CONVERTIR A POCONA EN POLO FRUTÍCOLA Y AGROINDUSTRIAL” Desde la Dirección de Desarrollo Productivo y Medio Ambiente, Rómer Paití impulsa ferias directas a mitad de precio, una planta de papa prefrita en Chulchungani y riego tecnificado. — El plan busca articular presupuestos con la Gobernación y frenar el abandono de parcelas en las comunidades."
+        },
+        {
+          "type": "paragraph",
+          "text": "Transformar la economía rural de Pocona exige intervenir en tres eslabones críticos que históricamente frenaron el ingreso campesino: la intermediación comercial, la venta de materia prima sin valor agregado y la vulnerabilidad frente a la sequía. Desde la Dirección de Desarrollo Productivo y Medio Ambiente del Gobierno Autónomo Municipal, Rómer Paití delinea una política pública orientada a reordenar la vocación económica del municipio hacia la fruticultura y la agroindustria."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lejos de limitarse al asistencialismo coyuntural, la apuesta institucional busca conectar la inversión municipal y departamental con mercados urbanos capaces de absorber la producción local a precios justos. Romper la cadena de intermediación en el campo Uno de los ejes centrales de la política económica municipal consiste en abrir canales de comercialización directa del productor al consumidor. Según explicó Rómer Paití, la Alcaldía gestiona espacios feriales en coordinación con la Gobernación de Cochabamba para que las comunidades de zonas como Incallajta y Laimiña vendan su cosecha sin intermediarios."
+        },
+        {
+          "type": "paragraph",
+          "text": "Frutos de manzana en rama en huertos productivos de Pocona, dentro de la estrategia frutícula municipal. — Foto Archivo de redacción.jpg POLÍTICA PRODUCTIVA Y GESTIÓN • DIRECCIÓN DE DESARROLLO ECONÓMICO PUNTO DE VISTA • ANÁLISIS Ing. Rómer Paití, Director de Desarrollo Productivo del GAM Pocona, durante la inspección de árboles de manzana en huertos locales. — Foto Archivo d.jpg “En el mercado de Cochabamba una caja de frutilla cuesta entre 30 y 35 bolivianos; nosotros la ofrecemos directo en 15 bolivianos” — Rómer Paití, director de Desarrollo Productivo y Medio Ambiente de Pocona."
+        },
+        {
+          "type": "paragraph",
+          "text": "Este esquema busca que el margen de ganancia permanezca en manos de las familias productoras y, al mismo tiempo, posicione la marca productiva de Pocona en la capital departamental. De tubérculo primario a industria en Chulchungani En el plano agroindustrial, Ejes de Gestión Municipal: 1. Comercialización directa: Ferias gestionadas ante la Gobernación donde la caja de frutilla baja de Bs 30–35 a Bs 15. 2. Industrialización: Planta municipal de Chulchungani que compra papa local y produce bastones y hojuelas prefritas para Cochabamba y Santa Cruz. 3."
+        },
+        {
+          "type": "paragraph",
+          "text": "Diversificación frutícola: Articulación con el programa Frutas de la Gobernación (manzana, durazno, vid y ensayos de chirimoya). 4. Seguridad hídrica: Construcción de atajados y expansión de riego tecnificado frente a las sequías. la gestión municipal apunta a industrializar su cultivo emblemático. En la zona alta del municipio opera la planta procesadora de papa de Chulchungani, donde la municipalidad acopia materia prima directamente de los comunarios para transformarla en hojuelas y bastones prefritos destinados a los mercados de Cochabamba y Santa Cruz."
+        },
+        {
+          "type": "paragraph",
+          "text": "Con esta infraestructura, la administración local pretende amortiguar las caídas estacionales en el precio de la papa fresca y consolidar una cadena productiva con mayor estabilidad económica."
+        },
+        {
+          "type": "paragraph",
+          "text": "Política de agua, riego y articulación con la Gobernación En el ámbito de gestión intergubernamental, Paití destacó la articulación con la Gobernación de Cochabamba para ampliar la frontera frutícola mediante el programa departamental de frutas —con plantines de manzana, durazno, vid y ensayos de chirimoya—, además de la construcción de atajados y sistemas de riego tecnificado para enfrentar el estiaje y dar mayor sostenibilidad a las comunidades agrícolas de Pocona."
+        },
+        {
+          "type": "paragraph",
+          "text": "Conda Baja: entre la fiesta de un día y la gestión pendiente Para entender la economía cotidiana de Conda Baja basta abordar uno de los buses que cubren la ruta desde Cochabamba."
+        },
+        {
+          "type": "paragraph",
+          "text": "En la parada del Sindicato de Autotransporte Mixto Conda, en la calle Moxos casi avenida 6 de Agosto, salen apenas dos frecuencias diarias —a las diez de la mañana y al mediodía—, con un pasaje de 40 bolivianos y vehículos que parten repletos de comerciantes que llevan al pueblo mercadería que allí no se produce ni se abastece con regularidad: cajas de pollo, bocaditos, snacks, gaseosas variadas y abundantes cargas de cerveza destinadas a la jornada festiva."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ese flujo de ida anticipa una asimetría evidente: mientras el consumo urbano sube hacia la comunidad para la fiesta, sacar la producción agrícola local hacia los mercados sigue descansando casi por completo en el esfuerzo individual. Una vez en el poblado, queda claro que la vitalidad de Conda Baja nace de su propia gente."
+        },
+        {
+          "type": "paragraph",
+          "text": "En la XVI Feria Agroproductiva, el intercambio directo entre agricultores y visitantes proyecta un movimiento económico cercano a los Bs 1.000 o Bs 1.200 por familia, mientras que actividades como el motocross —levantado en apenas tres días con corredores llegados desde Mizque— demuestran capacidad de convocatoria propia. A esa dinámica se suma el trabajo silencioso de productores como Maximiliana Terrazas, quien tras casi ocho años cultivando manzana resuelve por cuenta propia tanto los abonos como el flete hacia Cochabamba y el Valle."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sin embargo, esa energía de base convive con nudos administrativos y carencias materiales que limitan su alcance. La renuncia de Gerardo Jiménez Piérola y la consiguiente suspensión de la subalcaldía dejaron al descubierto fragilidades en la representación y continuidad de obras locales. A ello se suman el deterioro de los caminos vecinales y las limitaciones en insumos médicos y condiciones de atención señaladas desde el área de salud por el Dr. Luis Siles Luján, dentro de una red municipal que cubre a cerca de 12.000 habitantes en 15 establecimientos."
+        },
+        {
+          "type": "paragraph",
+          "text": "La propia jornada de cobertura periodística deja otra constatación elocuente sobre las limitaciones de infraestructura del distrito: en Conda Baja no existe ningún alojamiento disponible y el último transporte público de retorno parte a la una y media de la tarde, lo que obliga a cualquier visitante o equipo de trabajo a regresar en el día recurriendo a movilidad particular."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cuando el movimiento ferial y el entusiasmo festivo ceden paso a la rutina de la semana, lo que queda sobre la mesa es una exigencia de coherencia pública: consolidar el desarrollo de Conda Baja exige conectividad vial y transporte sostenido, estabilidad administrativa y servicios básicos acordes con el empuje de su gente."
+        }
+      ],
+      "media": [
+        {
+          "path": "/images/pocona/page-03-x18.webp",
+          "alt_text": "Imagen de Pocona en la edición La Sansi, página 3.",
+          "caption": "La Sansi en Pocona · 120 años"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "de-incallajta-y-quewinal-a-los-120-anos-la-ruta-historica-que-forjo-al-municipio",
+      "title": "De Incallajta y Quewiñal a los 120 años: la ruta histórica que forjó al municipio",
+      "subtitle": null,
+      "excerpt": "La memoria de Pocona reúne raíces incaicas, presencia franciscana, independencia y consolidación municipal.",
+      "category": "historia",
+      "category_name": "Historia",
+      "format": "chronicle",
+      "language": "es",
+      "page_start": 4,
+      "page_end": 4,
+      "display_order": 3,
+      "is_featured": false,
+      "published_at": "2026-11-22T12:00:00-04:00",
+      "date": "Noviembre de 2026",
+      "date_time": "2026-11-22",
+      "reading_time": 3,
+      "image": "/images/pocona/page-04-x22.webp",
+      "image_alt": "Imagen de Pocona en la edición La Sansi, página 4.",
+      "image_credit": "La Sansi · Comunicación Social UMSS · 2026",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "DE INCALLAJTA Y QUEWIÑAL A LOS 120 AÑOS: LA RUTA HISTÓRICA QUE FORJÓ AL Estudiantes tocando instrumentos tradicionales durante un desfile cívico en Pocona, en la memoria histórica y festiva del municipio.- Foto: Archivo de redacción. La ciudadela incaica del siglo XV, la presencia franciscana colonial y la Batalla de Quewiñal de 1812 anteceden a su creación municipal. — El 22 de noviembre de 1906 marca el hito oficial que hoy conmemora sus 120 años."
+        },
+        {
+          "type": "paragraph",
+          "text": "La conmemoración de los 120 años de creación oficial del Municipio de Pocona, este 22 de noviembre de 2026, sintetiza un recorrido histórico atravesado por vestigios prehispánicos, procesos fundacionales coloniales, combates por la independencia y disposiciones republicanas que configuraron su actual jurisdicción en la Provincia Carrasco. Raíces incaicas y presencia colonial franciscana De acuerdo con la reseña histórica institucional del municipio, los antecedentes de Pocona se remontan al periodo prehispánico e incaico."
+        },
+        {
+          "type": "paragraph",
+          "text": "En el siglo XV se edificó la ciudadela de Incallajta por órdenes del inca Túpac Yupanqui, obra que fue continuada posteriormente por Huayna Cápac como enclave estratégico en la región. Durante la época colonial, Pocona fue fundado entre los años 1535 y 1577 por MEMORIA E IDENTIDAD • 120 AÑOS DE POCONA (1906–2026) MUNICIPIO DE POCONA los misioneros franciscanos —aunque otras referencias mencionan el año 1956 sin contar con un documento original que lo determine—."
+        },
+        {
+          "type": "paragraph",
+          "text": "En aquel periodo colonial se registraron disputas por la distribución de tierras, la construcción del Templo de San Francisco de Asís y la configuración territorial vinculada a la Villa de Oropeza, hoy departamento de Cochabamba. La Batalla de Quewiñal en la gesta de 1812 En la etapa de la independencia, el territorio pocoñeño fue escenario de un episodio clave el 23 de mayo de 1812: la Batalla de Quewiñal."
+        },
+        {
+          "type": "paragraph",
+          "text": "El enfrentamiento ocurrió al paso de las tropas realistas comandadas por el general José Manuel Goyeneche, que avanzaban desde Potosí hacia Cochabamba para sofocar los levantamientos liderados por Esteban Arce y Mariano Antezana. Al atravesar Mizque y Pocona se produjo el choque de Quewiñal, que dejó como saldo varios patriotas muertos y heridos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rebasadas por las fuerzas de Goyeneche, las tropas de Esteban Arce se replegaron hacia el Valle Alto, mientras el ejército realista avanzaba por Cliza y Tarata hacia la Angostura, desembocando días después en los hechos del 27 de mayo de 1812 en la Colina de San Sebastián de Cochabamba, encabezados por Manuela Josefa Gandarillas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Creación municipal y consolidación en Carrasco En la etapa republicana, la institucionalidad de Pocona quedó marcada por hitos normativos sucesivos registrados en los antecedentes oficiales del municipio: el 22 de noviembre de 1906 fue oficialmente reconstituido como sección judicial y municipal — fecha conmemorada hoy en su 120 aniversario, vinculada en la memoria institucional a la creación de la tercera sección de la Provincia Carrasco—; posteriormente, la Ley del 25 de octubre de 1919 reconoció la Municipalidad de Pocona y el 23 de noviembre de 1919 consolidó su condición como tercera sección de la Provincia Carrasco."
+        },
+        {
+          "type": "paragraph",
+          "text": "HITOS HISTÓRICOS DE POCONA ● Siglo XV: Construcción de la ciudadela incaica de Incallajta por órdenes de Túpac Yupanqui y continuación bajo Huayna Cápac. ● 1535–1577: Fundación colonial de Pocona por misioneros franciscanos y edificación del Templo de San Francisco de Asís. ● 23 de mayo de 1812: Batalla de Quewiñal entre las fuerzas patriotas de Esteban Arce y las tropas realistas de José Manuel Goyeneche. ● 22 de noviembre de 1906: Fecha oficial de creación municipal conmemorada en este 120 aniversario (22 de noviembre de 2026). ● 25 de octubre y 23 de noviembre de 1919: Reconocimiento legal de la Municipalidad y consolidación como tercera sección de la Provincia Carrasco."
+        },
+        {
+          "type": "paragraph",
+          "text": "Fuente oficial: Documento institucional PRESENTACION.docx — Gobierno Autónomo Municipal de Pocona."
+        }
+      ],
+      "media": []
+    },
+    {
+      "id": 4,
+      "slug": "arquitectura-monumental-y-la-kallanka-en-chillijchi",
+      "title": "Arquitectura monumental y la Kallanka en Chillijchi",
+      "subtitle": null,
+      "excerpt": "Incallajta conserva una de las grandes edificaciones del Tawantinsuyu y concentra parte esencial de la identidad pocoñeña.",
+      "category": "patrimonio",
+      "category_name": "Patrimonio",
+      "format": "reportage",
+      "language": "es",
+      "page_start": 5,
+      "page_end": 5,
+      "display_order": 4,
+      "is_featured": true,
+      "published_at": "2026-11-22T12:00:00-04:00",
+      "date": "Noviembre de 2026",
+      "date_time": "2026-11-22",
+      "reading_time": 4,
+      "image": "/images/pocona/page-05-x34.webp",
+      "image_alt": "Imagen de Pocona en la edición La Sansi, página 5.",
+      "image_credit": "La Sansi · Comunicación Social UMSS · 2026",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Incallajta: la ciudadela incaica del siglo XV entre el valor patrimonial y la gestión municipal en Pocona Construida por Túpac Yupanqui y continuada por Huayna Cápac en el distrito de Chillijchi, la fortaleza monumental marca la identidad histórica del municipio. — El traspaso de su administración a la Alcaldía y el vínculo con el entorno productivo ordenan su conservación."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quien recorre los 120 kilómetros que separan a la ciudad de Cochabamba del distrito de Chillijchi pasa en pocos minutos de las parcelas sembradas de trigo y frutales a encontrarse de frente con muros de piedra que llevan más de cinco siglos en pie. Allí se levanta el complejo arqueológico de Incallajta, el principal referente patrimonial precolombino del Municipio de Pocona y la pieza histórica más emblemática con la que esta jurisdicción de la Provincia Carrasco conmemora sus 120 años de creación municipal."
+        },
+        {
+          "type": "paragraph",
+          "text": "Arquitectura monumental y la Kallanka en Chillijchi De acuerdo con la reseña histórica institucional del Gobierno Autónomo Municipal de Pocona, la edificación de Incallajta se remonta al siglo XV, cuando el inca Túpac Yupanqui ordenó levantar esta ciudadela fortificada que posteriormente fue continuada y consolidada por Huayna Cápac como un enclave estratégico y ceremonial del Tawantinsuyu en los valles orientales."
+        },
+        {
+          "type": "paragraph",
+          "text": "En el corazón del complejo, junto a la Plaza Central, destaca la Kallanka, registrada como una de las mayores edificaciones techadas de una sola nave construidas en el Tawantinsuyu: alcanza 78 metros de largo por 26 metros de ancho, cuenta con 12 puertas y 44 hornacinas, y originalmente estuvo cubierta por un techo de dos aguas que albergaba funciones administrativas, militares, políticas y ceremoniales."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dentro de la división territorial del municipio, este monumento se ubica en el distrito de Chillijchi, mientras que el vecino distrito de Chimboata (a 130 km de Cochabamba) complementa ese mapa histórico con su propio legado precolombino."
+        },
+        {
+          "type": "paragraph",
+          "text": "De la administración comunal a la gestión municipal PATRIMONIO Y ARQUEOLOGÍA • INCALLAJTA EN CHILLIJCHI Vista interior de los muros de piedra y la Kallanka en el complejo arqueológico de Incallajta, municipio de Pocona. — Foto: Archivo/foto bolivia 360 Más allá de su valor arqueológico, el manejo administrativo y operativo de Incallajta atravesó un giro institucional decisivo en los últimos años."
+        },
+        {
+          "type": "paragraph",
+          "text": "Según explicó en entrevista el exsubalcalde de Conda Baja, Gerardo Jiménez Piérola, anteriormente la administración de espacios estratégicos como Incallajta y el entorno del parque eólico recaía en la subcentral, un modelo bajo el cual se solicitaban recursos a la municipalidad para tareas de mantenimiento sin que los ingresos generados ingresaran a las arcas públicas. Para superar esa dispersión y dotar de respaldo técnico al sitio, se impulsaron estudios en coordinación con universidades tras los cuales la administración de Incallajta pasó directamente a manos del Gobierno Autónomo Municipal de Pocona."
+        },
+        {
+          "type": "paragraph",
+          "text": "El propósito de este traspaso institucional es sostener el mantenimiento permanente del complejo, resguardar su conservación patrimonial y transparentar el manejo de los recursos que genera la actividad turística. Un corredor patrimonial y natural por articular El peso histórico de Incallajta forma parte de un abanico más amplio de atractivos distribuidos en los cinco distritos del municipio."
+        },
+        {
+          "type": "paragraph",
+          "text": "En la misma jurisdicción de Pocona conviven la arquitectura colonial y republicana del centro poblado capitalino —donde se erige el Templo de San Francisco de Asís y la Plaza Quewiñal—, los paisajes de altura de Huayapacha y espacios naturales del distrito de Conda como las cataratas de Larimarca, Inti Wasi y Uma Jalanta en Aya Uma. En los alrededores inmediatos de Incallajta, el patrimonio monumental convive día a día con la actividad agrícola de las comunidades. Desde la Dirección de Desarrollo Productivo y Medio Ambiente, encabezada por el Ing."
+        },
+        {
+          "type": "paragraph",
+          "text": "Romer Alejandro Paití Balda, la gestión municipal impulsa precisamente el fortalecimiento productivo y la comercialización directa para las familias de zonas como Incallajta y Laimiña, articulando la vocación frutícola y agrícola del entorno con ferias y riego tecnificado. Al cumplir 120 años de vida municipal, el desafío central para Pocona consiste en integrar esa dinámica productiva con un circuito turístico ordenado y sostenible: garantizar Panel interpretativo de la Kallanka — Foto: Archivo/foto bolivia 360.terceros."
+        },
+        {
+          "type": "paragraph",
+          "text": "FICHA PATRIMONIAL Y CLAVES PARA EL VISITANTE ● Ubicación: Distrito de Chillijchi, Municipio de Pocona (Provincia Carrasco), a 120 km de la ciudad de Cochabamba. ● Origen histórico: Siglo XV; edificación iniciada por Túpac Yupanqui y continuada por Huayna Cápac. ● Estructura emblemática: La Kallanka junto a la Plaza Central (78 m de largo x 26 m de ancho, 12 puertas y 44 hornacinas), espacio multifuncional administrativo, militar, político y ceremonial. ● Administración actual: Gobierno Autónomo Municipal de Pocona (tras estudios técnicos con universidades) y articulación territorial con la Dirección de Desarrollo Productivo y Medio Ambiente (Ing."
+        },
+        {
+          "type": "paragraph",
+          "text": "Romer Alejandro Paití Balda). ● Corredor complementario: Legado precolombino de Chimboata (130 km de Cochabamba), centro histórico de Pocona (140 km) y sitios naturales como las cataratas de Larimarca, Inti Wasi y Uma Jalanta en Aya Uma. Fuentes: Documento oficial PRESENTACION.docx (GAM Pocona), panel informativo de sitio de Incallajta y entrevistas de cobertura de Horst Brun. señalización clara, información verificada para quienes llegan desde Cochabamba y servicios adecuados sin comprometer ni la integridad arqueológica de Incallajta ni el equilibrio de las comunidades rurales que la rodean."
+        },
+        {
+          "type": "paragraph",
+          "text": "Fuentes: Documento oficial PRESENTACION.docx (GAM Pocona), panel informativo de sitio de Incallajta y entrevistas de cobertura de Horst Brun. Vista panorámica de Incallajta en Pocona. — Foto: Archivo/foto bolivia 360."
+        }
+      ],
+      "media": [
+        {
+          "path": "/images/pocona/page-05-x38.webp",
+          "alt_text": "Imagen de Pocona en la edición La Sansi, página 5.",
+          "caption": "La Sansi en Pocona · 120 años"
+        },
+        {
+          "path": "/images/pocona/page-05-x36.webp",
+          "alt_text": "Imagen de Pocona en la edición La Sansi, página 5.",
+          "caption": "La Sansi en Pocona · 120 años"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "gigantes-de-viento-en-tierra-agricola-el-parque-eolico-de-qollpana-entre-la-energia-y-la-gestion-local",
+      "title": "Gigantes de viento en tierra agrícola: el Parque Eólico de Qollpana entre la energía y la gestión local",
+      "subtitle": null,
+      "excerpt": "Diez aerogeneradores y 27 MW conviven con las comunidades agrícolas de las alturas de Pocona.",
+      "category": "territorio",
+      "category_name": "Territorio",
+      "format": "reportage",
+      "language": "es",
+      "page_start": 6,
+      "page_end": 6,
+      "display_order": 5,
+      "is_featured": false,
+      "published_at": "2026-11-22T12:00:00-04:00",
+      "date": "Noviembre de 2026",
+      "date_time": "2026-11-22",
+      "reading_time": 3,
+      "image": "/images/pocona/page-06-x43.webp",
+      "image_alt": "Imagen de Pocona en la edición La Sansi, página 6.",
+      "image_credit": "La Sansi · Comunicación Social UMSS · 2026",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Gigantes de viento en tierra agrícola: el Parque Eólico de Qollpana entre la energía Con 10 aerogeneradores y 27 MW de potencia instalada operados por ENDE Corani, la planta eólica marca el paisaje en altura del municipio. — La administración del entorno y los desafíos de gestión local definen la convivencia con la obra. En las alturas del municipio de Pocona, las torres y aspas del Parque Eólico de Qollpana dibujan una silueta moderna sobre un paisaje tradicionalmente marcado por el trabajo agrícola, las distancias rurales y los cambios estacionales."
+        },
+        {
+          "type": "paragraph",
+          "text": "La presencia de esta infraestructura energética dentro del territorio contrasta con las necesidades cotidianas que se palpan en las comunidades y distritos del municipio. Presencia en altura y contraste rural Desde el recorrido realizado por las distintas comunidades del municipio de Pocona, el parque eólico aparece visualmente como un hito de gran escala que domina la geografía alta de la zona. Sin embargo, su despliegue tecnológico convive con las condiciones modestas en las que transcurre la vida cotidiana de los productores agrícolas y vecinos."
+        },
+        {
+          "type": "paragraph",
+          "text": "A lo largo del trabajo de campo, se constató que la generación eléctrica de alcance nacional coexiste en la misma jurisdicción con demandas locales en infraestructura vial, redes de y la gestión local en Pocona ENERGÍA Y TERRITORIO • PARQUE EÓLICO DE QOLLPANA Aerogeneradores del Parque Eólico de Qollpana sobre las alturas del municipio de Pocona. - Foto: Archivo de redacción. Turbinas eólicas y entorno rural en la zona alta de Pocona. — Foto: Archivo de redacción. transporte intercomunal y acceso uniforme a servicios básicos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ese contraste forma parte del escenario real en el que Pocona conmemora sus 120 años de creación municipal. Administración local y reto de gestión En la entrevista realizada al exsubalcalde de Conda Baja, Gerardo Jiménez Piérola, se abordó el proceso de ordenamiento administrativo que asumió la jurisdicción respecto a los espacios estratégicos del municipio."
+        },
+        {
+          "type": "paragraph",
+          "text": "Según detalló la exautoridad, áreas clave como el sitio del parque eólico y el complejo arqueológico de Incallajta pasaron de un modelo de manejo previo a cargo de la subcentral a una estructura de administración directa por parte del Gobierno Autónomo Municipal de Pocona. Este traspaso institucional se consolidó tras la elaboración de estudios técnicos con universidades, con el objetivo de normar el mantenimiento, resguardar la conservación y transparentar el manejo de los recursos generados en la zona."
+        },
+        {
+          "type": "paragraph",
+          "text": "A ciento veinte años de la creación municipal de Pocona, la convivencia entre grandes obras de infraestructura energética, el patrimonio histórico-cultural y la vida rural cotidiana plantea un desafío central de gestión: articular mecanismos para que la presencia de estos proyectos estratégicos se traduzca también en mejoras sostenidas para las comunidades del municipio."
+        },
+        {
+          "type": "paragraph",
+          "text": "DATOS OFICIALES DEL PARQUE EÓLICO QOLLPANA OPERADOR ENDE Corani S.A. (filial de ENDE Corporación) UBICACIÓN Municipio de Pocona, Provincia Carrasco, departamento de Cochabamba FASE I (INGRESO EN OPERACIÓN: 2014) 2 unidades de generación con una potencia instalada de 3,00 MW (factor de planta anual 2025: 44,2 %; generación bruta acumulada enero–octubre 2026: 9.692,8 MWh) FASE II (INGRESO EN OPERACIÓN: 2016) 8 unidades de generación con una potencia instalada de 24,00 MW (factor de planta anual 2025: 21,2 %; generación bruta acumulada enero–octubre 2026: 43.755,5 MWh) CAPACIDAD TOTAL INSTALADA 27,00 MW distribuidos en 10 aerogeneradores que aportan energía limpia al Sistema Interconectado Nacional (SIN), con trabajos de optimización técnica ejecutados por ENDE en julio de 2026."
+        },
+        {
+          "type": "paragraph",
+          "text": "FUENTE OFICIAL Ficha técnica del Parque Eólico Qollpana — ENDE Corani S.A. (actualización noviembre de 2026) y reportes institucionales de ENDE Corporación. (Fuente: Ficha Técnica Oficial de ENDE Corani S.A., actualización noviembre de 2026)"
+        }
+      ],
+      "media": [
+        {
+          "path": "/images/pocona/page-06-x45.webp",
+          "alt_text": "Imagen de Pocona en la edición La Sansi, página 6.",
+          "caption": "La Sansi en Pocona · 120 años"
+        },
+        {
+          "path": "/images/pocona/page-06-x47.webp",
+          "alt_text": "Imagen de Pocona en la edición La Sansi, página 6.",
+          "caption": "La Sansi en Pocona · 120 años"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "ocho-anos-cultivando-manzana-en-conda-baja-entre-fletes-propios-y-el-reclamo-por-mejores-caminos",
+      "title": "Ocho años cultivando manzana en Conda Baja entre fletes propios y el reclamo por mejores caminos",
+      "subtitle": null,
+      "excerpt": "La historia de Maximiliana Terrazas retrata el esfuerzo de las familias fruticultoras y sus desafíos de transporte.",
+      "category": "produccion",
+      "category_name": "Producción",
+      "format": "profile",
+      "language": "es",
+      "page_start": 7,
+      "page_end": 7,
+      "display_order": 6,
+      "is_featured": false,
+      "published_at": "2026-11-22T12:00:00-04:00",
+      "date": "Noviembre de 2026",
+      "date_time": "2026-11-22",
+      "reading_time": 4,
+      "image": "/images/pocona/page-07-x52.webp",
+      "image_alt": "Imagen de Pocona en la edición La Sansi, página 7.",
+      "image_credit": "La Sansi · Comunicación Social UMSS · 2026",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Ocho años cultivando manzana a pulso en Conda Baja entre fletes propios y el reclamo por mejores caminos Oriunda de la zona, Maximiliana Terrazas combina frutales, flores y hortalizas para abastecer mercados de Cochabamba y el Valle. — Sin vehículo propio y asumiendo abonos e insumos, pide apoyo vial y técnico a la Alcaldía y la Gobernación. En las parcelas de Conda Baja, sostener una huerta frutícola depende tanto del clima de cada temporada como de la capacidad de cada familia para resolver el transporte y los insumos por cuenta propia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Maximiliana Terrazas, productora oriunda de la zona, lleva casi ocho años dedicada al cultivo de manzana como eje de su trabajo agrícola en este distrito de Pocona. Su experiencia retrata la realidad cotidiana de los pequeños productores del municipio: tierra fértil y diversidad de cultivos, pero una cadena de comercialización que todavía descansa casi por completo en el esfuerzo individual."
+        },
+        {
+          "type": "paragraph",
+          "text": "Diversificación en la parcela y cosecha variable Aunque la manzana concentra su apuesta frutícola —y es el producto principal con el que participa en la feria local—, Maximiliana Terrazas diversifica su terreno con flores, maíz, arveja, papa, cebolla, durazno y zapallo para equilibrar los ingresos del hogar durante el año. Según explicó en terreno, los volúmenes de producción cambian según las condiciones Maximiliana junto a su nieta en su huerto, Pocona - Foto Redacción."
+        },
+        {
+          "type": "paragraph",
+          "text": "ECONOMÍA FAMILIAR Y CAMPO • PRODUCTORES DE CONDA BAJA de cada gestión agrícola: hay temporadas de cosecha abundante y otras en las que el rendimiento baja, obligando a administrar con cuidado cada entrega. “A veces sale harto y a veces poco nomás; contratamos carro para entregar en Cochabamba y el Valle” — Maximiliana Terrazas, productora de manzana de Conda Baja. Sacar la fruta hasta Cochabamba y el Valle Toda la producción de manzana que sale de su parcela tiene como destino los mercados de Cochabamba y la región del Valle."
+        },
+        {
+          "type": "paragraph",
+          "text": "Al no contar con vehículo propio, Terrazas debe contratar transporte particular para trasladar su carga, un gasto que se suma a la compra directa de abonos e insumos agrícolas sin respaldo estatal constante. Caminos y apoyo pendiente para el productor Para los agricultores de Conda Baja, el estado de las vías de acceso resulta decisivo al momento de sacar productos perecederos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Por ello, el pedido de Maximiliana Terrazas hacia el Gobierno Autónomo Municipal de Pocona y la Gobernación de Cochabamba apunta a dos frentes concretos: el mantenimiento y mejora de los caminos carreteros y mayor colaboración con semillas, abonos e insumos para fortalecer la producción frutícola de la zona. SEMBRADÍOS Y PAISAJE AGRÍCOLA Recorrer los caminos y laderas del municipio de Pocona permite leer su economía directamente sobre el terreno: los sembradíos ordenan el paisaje rural y marcan la actividad principal de las familias en sus distintos distritos."
+        },
+        {
+          "type": "paragraph",
+          "text": "A 120 años de su creación municipal, la agricultura continúa siendo la base material del territorio, combinando cultivos tradicionales de ciclo anual con parcelas frutícolas que ganan espacio. PISOS PRODUCTIVOS ENTRE TUBÉRCULOS Y FRUTALES De acuerdo con lo relevado en terreno junto a productores y autoridades locales, las zonas altas del municipio mantienen una fuerte vocación por la papa —cultivo emblemático que abastece tanto el consumo fresco como la planta procesadora de Chulchungani—, además de cereales y leguminosas como maíz, trigo y arveja."
+        },
+        {
+          "type": "paragraph",
+          "text": "En sectores de valle y cabecera de valle como Conda Baja e Incallajta, ese mosaico agrícola se amplía hacia huertos de manzana, durazno, frutilla a campo abierto, hortalizas y flores, diversificando las cosechas a lo largo del año. EL AGUA Y EL COSTO DE PRODUCIR EN PARCELA Detrás del verde de los sembradíos aparecen los factores que definen la rentabilidad de cada campaña."
+        },
+        {
+          "type": "paragraph",
+          "text": "En las entrevistas recogidas en el municipio, los productores coincidieron en que el acceso oportuno al agua de riego, la inversión en abonos e insumos y el control frente a las heladas determinan si una cosecha alcanza para sostener a la familia. Mientras desde la Dirección de Desarrollo Productivo y Medio Ambiente se impulsa la construcción de atajados y sistemas de riego tecnificado, en distritos como Conda Baja los agricultores aguardan que las obras hídricas lleguen de manera efectiva a cada parcela afiliada."
+        },
+        {
+          "type": "paragraph",
+          "text": "DEL SURCO FAMILIAR A LOS MERCADOS DEL VALLE Una vez levantada la cosecha, el desafío se traslada al transporte y la comercialización. Gran parte de la producción agrícola y frutícola de Pocona sale hacia las ferias locales y los mercados de Punata, el Valle y la ciudad de Cochabamba, donde los agricultores buscan defender el precio frente a los intermediarios y cubrir los costos de flete. CULTIVOS IDENTIFICADOS POR PISO ECOLÓGICO ZONA ALTA Papa (consumo fresco e industrialización en Chulchungani), maíz, trigo y cereales. CONDA BAJA Manzana, durazno, maíz, arveja, papa, cebolla, zapallo y flores."
+        },
+        {
+          "type": "paragraph",
+          "text": "INCALLAJTA Y LAIMIÑA Frutilla a campo abierto, papa, maíz y trigo. Fuente verificada: Cobertura en terreno y entrevistas a Rómer Paití, Maximiliana Terrazas, Wilder Quiñones y Gerardo Jiménez Piérola."
+        }
+      ],
+      "media": []
+    },
+    {
+      "id": 7,
+      "slug": "la-xvi-feria-agroproductiva-de-conda-baja-activa-el-intercambio-directo-de-cosechas",
+      "title": "La XVI Feria Agroproductiva de Conda Baja activa el intercambio directo de cosechas",
+      "subtitle": null,
+      "excerpt": "Papa, cereales y frutales se encuentran con compradores en una jornada que también reúne motocross y comunidad.",
+      "category": "produccion",
+      "category_name": "Producción",
+      "format": "chronicle",
+      "language": "es",
+      "page_start": 8,
+      "page_end": 8,
+      "display_order": 7,
+      "is_featured": false,
+      "published_at": "2026-11-22T12:00:00-04:00",
+      "date": "Noviembre de 2026",
+      "date_time": "2026-11-22",
+      "reading_time": 3,
+      "image": "/images/pocona/page-08-x61.webp",
+      "image_alt": "Imagen de Pocona en la edición La Sansi, página 8.",
+      "image_credit": "La Sansi · Comunicación Social UMSS · 2026",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Productores de la subcentral exhiben papa, cereales y frutales de temporada en una jornada de venta sin intermediarios. — Una competencia de motocross acompaña la actividad como atractivo paralelo en el distrito. En Conda Baja, la décima sexta versión de la Feria Agroproductiva convierte el espacio comunal en un punto de encuentro comercial donde los agricultores exponen el resultado de su trabajo agrícola y frutícola sin pasar por intermediarios."
+        },
+        {
+          "type": "paragraph",
+          "text": "A lo largo de la jornada, el intercambio directo entre vecinos y visitantes marca el pulso económico de esta subcentral del municipio de Pocona, acompañada además por una competencia de motocross como atractivo paralelo del día. Más allá del ambiente festivo, la feria funciona como un termómetro concreto de la capacidad productiva del distrito y de la urgencia de sostener canales estables de comercialización para las familias campesinas."
+        },
+        {
+          "type": "paragraph",
+          "text": "La XVI Feria Agroproductiva de Conda Baja activa el intercambio directo de cosechas y proyecta hasta 1.200 bolivianos por familia Preparación de comida tradicional (k’isawawas) en Conda Baja / Pocona. Foto: CR Placeres de la Vida PRODUCCIÓN Y MERCADO LOCAL • SUBCENTRAL CONDA BAJA Economía directa en la subcentral Desde la Dirección de Desarrollo Productivo y Medio Ambiente del Gobierno Autónomo Municipal de Pocona, su titular Rómer Paití explicó que el objetivo principal de esta decimosexta edición es que los comunarios muestren la variedad de su cosecha y dinamicen el consumo interno."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Se busca que la gente de la subcentral Conda Baja demuestre su producción agrícola y frutícola y genere economía entre la misma población” — Rómer Paití, director de Desarrollo Productivo y Medio Ambiente de Pocona. De acuerdo con las estimaciones municipales recogidas durante la actividad, la feria proyecta un movimiento económico de entre 1.000 y 1.200 bolivianos por familia participante, impulsado por la venta directa en los puestos instalados por las comunidades. Kisa Wawas comida popular de Pocona. Foto: Placeres de la vida."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cosecha local y escaparate productivo Sobre las mesas y aguayos de exposición destacan variedades de papa, tubérculos, cereales y frutales de temporada que sostienen la economía rural de Conda Baja. Para los productores, la muestra permite medir precios, intercambiar semillas y productos entre zonas cercanas y visibilizar el trabajo agrícola frente a quienes llegan desde otros puntos del municipio y de la carretera troncal."
+        },
+        {
+          "type": "paragraph",
+          "text": "El contraste entre la feria y la gestión distrital Mientras la muestra agroproductiva —y el movimiento paralelo del motocross en el sector— concentra a las familias y activa el comercio local durante la jornada, en el distrito persiste el reclamo por la falta de continuidad institucional tras la suspensión de la subalcaldía. El desafío para los productores de Conda Baja sigue siendo que el impulso comercial de una feria anual se traduzca en apoyo técnico, riego y mercados permanentes durante todo el año."
+        },
+        {
+          "type": "paragraph",
+          "text": "ACTUALIDAD PRODUCTIVA • JORNADA FERIAL EN POCONA Productores de Pocona llenan los puestos de la feria con cosechas frescas y venta directa al público Agricultores de distintas comunidades exhiben papa, manzana, frutilla, cereales y hortalizas en un encuentro comercial sin intermediarios. Una variada oferta de cosechas locales marca el pulso de la feria agroproductiva en Pocona, donde agricultores de distintas comunidades instalaron sus puestos para comercializar directamente al público."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sobre mesas y aguayos se exhiben variedades de papa seleccionada, frutilla roja, manzanas y duraznos de temporada, junto con choclos, habas, arvejas, cebollas, zapallos y flores recién cortadas. La jornada funciona como una vitrina inmediata de la producción rural del municipio, permitiendo que los propios comunarios presenten el resultado de su trabajo agrícola sin pasar por cadenas de intermediación. Vitrina agrícola en plena jornada Durante el recorrido por el recinto ferial, el movimiento de vecinos y visitantes se concentra en los puestos de alimentos de consumo diario y frutas de estación."
+        },
+        {
+          "type": "paragraph",
+          "text": "Los agricultores explican el origen de cada producto, ofrecen muestras al público y acuerdan precios directos en cada mesa. Compra directa y precios al instante Para los compradores del pueblo y de comunidades cercanas, la feria representa una oportunidad concreta para abastecerse de productos frescos a precios accesibles, mientras que para las familias campesinas significa liquidez inmediata y visibilidad para la producción local de Pocona."
+        }
+      ],
+      "media": [
+        {
+          "path": "/images/pocona/page-08-x65.webp",
+          "alt_text": "Imagen de Pocona en la edición La Sansi, página 8.",
+          "caption": "La Sansi en Pocona · 120 años"
+        },
+        {
+          "path": "/images/pocona/page-08-x63.webp",
+          "alt_text": "Imagen de Pocona en la edición La Sansi, página 8.",
+          "caption": "La Sansi en Pocona · 120 años"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "escasez-de-medicamentos-y-distancias-limitan-la-atencion-medica-en-conda-baja",
+      "title": "Escasez de medicamentos y distancias limitan la atención médica en Conda Baja",
+      "subtitle": null,
+      "excerpt": "El centro de salud atiende a una población dispersa con insumos reducidos y dificultades de transporte.",
+      "category": "servicios",
+      "category_name": "Servicios",
+      "format": "reportage",
+      "language": "es",
+      "page_start": 9,
+      "page_end": 9,
+      "display_order": 8,
+      "is_featured": false,
+      "published_at": "2026-11-22T12:00:00-04:00",
+      "date": "Noviembre de 2026",
+      "date_time": "2026-11-22",
+      "reading_time": 5,
+      "image": "/images/pocona/page-09-x74.webp",
+      "image_alt": "Imagen de Pocona en la edición La Sansi, página 9.",
+      "image_credit": "La Sansi · Comunicación Social UMSS · 2026",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Escasez de medicamentos y distancias limitan la atención médica en Conda Baja El centro de salud estuvo casi un mes y medio sin paracetamol y enfrenta lotes reducidos para 12.000 habitantes en 15 establecimientos. — Las afecciones gastrointestinales lideran las consultas mientras el transporte y las creencias religiosas frenan la prevención. Las enfermedades gastrointestinales por hábitos de alimentación y ayuno prolongado durante la jornada agrícola encabezan hoy las consultas en el Centro de Salud de Conda Baja, donde el personal médico trabaja con dotaciones reducidas de insumos básicos. El médico encargado del establecimiento, Dr."
+        },
+        {
+          "type": "paragraph",
+          "text": "Luis Siles Luján, advirtió que la falta de medicamentos esenciales —incluidos analgésicos de uso diario y fármacos de emergencia— debilita la capacidad de respuesta frente a una población dispersa. Aunque la instalación de baños mediante un programa con Water For People redujo los cuadros diarreicos en las familias beneficiadas, no toda la población accedió a esa cobertura y las infecciones estomacales continúan marcando la demanda diaria en consulta."
+        },
+        {
+          "type": "paragraph",
+          "text": "Farmacia al límite para 12.000 habitantes De acuerdo con Siles Luján, el abastecimiento del Sistema SALUD RURAL • CENTRO DE SALUD CONDA BAJA Foto: El médico Interactivo-Mexico Único de Salud (SUS) sufrió dificultades tras el cambio de gestión municipal y el encarecimiento de insumos por el alza del dólar. Durante casi un mes y medio el centro careció de paracetamol, además de enfrentar stock mínimo en medicamentos de emergencia."
+        },
+        {
+          "type": "paragraph",
+          "text": "El médico explicó que el municipio de Pocona distribuye sus compras en lotes pequeños entre 15 establecimientos de salud para atender a cerca de 12.000 habitantes, lo que deja desabastecidos a los centros con mayor afluencia. En Conda Baja no funciona una farmacia privada permanente — solo abrió una que atiende algunos días—, por lo que los pacientes dependen casi por completo de la farmacia institucional."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sin especialistas y con referencia a Totora y Punata La red municipal de salud opera con 15 establecimientos que cuentan con auxiliar de enfermería y ocho centros de primer nivel con médico y enfermera, además de cuatro ambulancias y un bus odontológico actualmente fuera de servicio. Al no existir un hospital de segundo nivel ni médicos especialistas en el municipio, los casos que requieren pediatría, ginecología o cirugía se refieren a Totora, mientras que especialidades como cardiología o dermatología se derivan a Punata o, en última instancia, al Hospital Viedma en Cochabamba."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Estuvimos casi un mes y medio sin paracetamol, que es de uso diario; nos llegan lotes muy pequeños para 15 establecimientos” — Dr. Luis Siles Luján, médico del Centro de Salud Conda Baja. Transporte escaso y barreras en prevención Más allá del consultorio, la atención preventiva choca con caminos riesgosos, escaso transporte público hacia las comunidades alejadas y factores culturales. El Dr."
+        },
+        {
+          "type": "paragraph",
+          "text": "Siles Luján señaló que, pese a impulsar pesquisas de cáncer cervicouterino, próstata, tuberculosis, Chagas y pruebas gratuitas de VIH junto al programa SAFCI, el seguimiento en planificación familiar enfrenta resistencia debido a que más del 90% de la población profesa creencias evangélicas y rechaza los métodos anticonceptivos. En ese contexto, varias mujeres acuden de forma reservada al centro de salud para recibir anticonceptivos inyectables trimestrales sin conocimiento de sus parejas o familiares, reflejando una tensión cotidiana entre salud pública, acceso geográfico y tradición religiosa en el distrito."
+        },
+        {
+          "type": "paragraph",
+          "text": "HISTORIAS DE ÉXITO • EL NUEVO ROSTRO DEL CAMPO EN INCALLAJTA WILDER QUIÑONES: EL JOVEN QUE APOSTÓ POR LA FRUTILLA EN INCALLAJTA Y HOY DESPACHA HASTA 200 KILOS SEMANALES A COCHABAMBA El cultivo a campo abierto supera el margen económico de la papa, el maíz y el trigo en esta zona histórica de Pocona. — Con 26 años, el productor Wilder Quiñones Arnéz cosecha cada semana y proyecta expandir su producción por iniciativa propia."
+        },
+        {
+          "type": "paragraph",
+          "text": "En los surcos a campo abierto que rodean la zona histórica de Incallajta, Wilder Quiñones Arnéz revisa cada planta con la seguridad de quien conoce esa tierra desde niño. A sus 26 años, mientras muchos jóvenes del área rural buscan salir hacia las ciudades en busca de oportunidades, él encontró en su propia comunidad la fórmula para levantar un emprendimiento agrícola rentable: cambiar la dependencia de los cultivos tradicionales por la producción intensiva de frutilla."
+        },
+        {
+          "type": "paragraph",
+          "text": "Su historia resume un giro silencioso pero firme en el campo de Pocona, donde la innovación productiva nace del esfuerzo individual y de la constancia semanal. CRECER EN INCALLAJTA Y ELEGIR OTRO CAMINO Nacido y criado en Incallajta, Wilder creció viendo el esfuerzo que demandan la papa, el maíz y el trigo: meses enteros de trabajo para obtener márgenes económicos ajustados y sujetos a la volatilidad de los precios. Decidido a buscar una alternativa con mayor retorno por parcela, apostó por la frutilla a campo abierto."
+        },
+        {
+          "type": "paragraph",
+          "text": "La decisión marcó un antes y un después en su economía familiar. Frente a la siembra tradicional de ciclo largo, la frutilla le ofreció liquidez continua y una rentabilidad claramente superior. EL RITMO DE LA COSECHA SEMANAL Hoy, el trabajo en su huerta tiene calendario fijo: todas las semanas realiza cosecha y selección manual por tamaño para asegurar calidad antes de enviar la fruta hacia los mercados de Cochabamba. En cada despacho salen entre 150 y 200 kilos de frutilla fresca que encuentran demanda inmediata en la capital departamental."
+        },
+        {
+          "type": "paragraph",
+          "text": "“La frutilla rinde mucho mejor que la papa, el maíz o el trigo; cada semana sacamos entre 150 y 200 kilos seleccionados hacia Cochabamba” — Wilder Quiñones Arnéz, productor de frutilla de Incallajta. VENCER EL FRÍO SIN RESPALDO EXTERNO El éxito de sus envíos semanales no estuvo libre de obstáculos. Cultivo exigente, la frutilla a campo abierto requiere vigilancia constante frente a las heladas y las enfermedades estacionales que amenazan la planta, aunque en los meses de calor compensa con picos altos de rendimiento."
+        },
+        {
+          "type": "paragraph",
+          "text": "Todo ese aprendizaje y crecimiento lo sostuvo por iniciativa propia: según relata, hasta la fecha no ha recibido asistencia técnica institucional ni créditos de fomento por parte de las autoridades, financiando cada avance con los propios frutos de su cosecha. UNA PRUEBA DE QUE EL CAMPO TIENE FUTURO ºlos 120 años de historia de Pocona, sino también tierra fértil para jóvenes productores capaces de transformar la agricultura local en una historia de éxito sostenible."
+        }
+      ],
+      "media": [
+        {
+          "path": "/images/pocona/page-09-x72.webp",
+          "alt_text": "Imagen de Pocona en la edición La Sansi, página 9.",
+          "caption": "La Sansi en Pocona · 120 años"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "educacion-cultura-y-turismo-como-ejes-de-arraigo-en-los-120-anos-de-pocona",
+      "title": "Educación, cultura y turismo como ejes de arraigo en los 120 años de Pocona",
+      "subtitle": null,
+      "excerpt": "La agenda conmemorativa articula escuelas, salud comunitaria, cultura y la puesta en valor del patrimonio.",
+      "category": "cultura",
+      "category_name": "Cultura",
+      "format": "reportage",
+      "language": "es",
+      "page_start": 10,
+      "page_end": 10,
+      "display_order": 9,
+      "is_featured": false,
+      "published_at": "2026-11-22T12:00:00-04:00",
+      "date": "Noviembre de 2026",
+      "date_time": "2026-11-22",
+      "reading_time": 6,
+      "image": "/images/pocona/page-10-x83.webp",
+      "image_alt": "Imagen de Pocona en la edición La Sansi, página 10.",
+      "image_credit": "La Sansi · Comunicación Social UMSS · 2026",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Educación, cultura y turismo como ejes de arraigo en los 120 años de Pocona Lic. Wilber Cano Franco, director de Desarrollo Humano, Cultura y Turismo del GAM Pocona, durante su labor institucional en el municipio. - Foto: Redacción. Desde la Dirección de Desarrollo Humano, Cultura y Turismo, encabezada por Lic. Wilber Cano Franco, se coordina la agenda cultural y educativa del aniversario. — El fortalecimiento escolar, la salud comunitaria y la puesta en valor de Incallajta marcan los desafíos sociales del municipio."
+        },
+        {
+          "type": "paragraph",
+          "text": "En el marco de la conmemoración de los 120 años de creación del Municipio de Pocona, el área de Desarrollo Humano, Cultura y Turismo ocupa un rol central en la articulación social del territorio. Bajo la dirección de Lic. Wilber Cano Franco —quien asume también la Coordinación General de los actos conmemorativos del 21 y 22 de noviembre de 2026—, esta cartera concentra la vinculación cotidiana con las unidades educativas, la red municipal de salud, las expresiones culturales y la promoción de los atractivos patrimoniales de los cinco distritos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Articulación educativa y arraigo juvenil De acuerdo con los registros oficiales de participación institucional del municipio, la estructura educativa de Pocona se vertebra a través de una red de núcleos y unidades educativas distribuidas en sus distintas comunidades: Chimboata (U.E. Daniel Sánchez Bustamante), Taller Don Bosco, Huayapacha (U.E. Don Esteban Arce), GESTIÓN SOCIAL Y PATRIMONIO • DESARROLLO HUMANO, CULTURA Y TURISMO Cocapata (U.E. 23 de Marzo), Centro de Educación Alternativa, Monte Puncu (U.E. 6 de Junio), Lope Mendoza (U.E. Víctor Paz Estenssoro), Unidad Educativa San Francisco de Asís, Laimiña (U.E."
+        },
+        {
+          "type": "paragraph",
+          "text": "Julio Guardia Sandoval), Conda Baja (U.E. Ismael Montes) y Phuyuhasi (U.E. 2 de Agosto), además de la Unidad Educativa 23 de Mayo en la capital histórica. En el programa oficial del aniversario se contempla la entrega de material de música e incentivos destinados al Bachillerato Técnico Humanístico y al deporte estudiantil. Este respaldo responde a una preocupación recurrente recogida durante la cobertura en terreno: la necesidad de ofrecer herramientas técnicas y oportunidades de formación para evitar que los jóvenes abandonen sus comunidades apenas concluyen la secundaria."
+        },
+        {
+          "type": "paragraph",
+          "text": "Salud comunitaria y cobertura en los distritos En el ámbito de la atención social básica, la Red de Salud de Pocona opera con 15 establecimientos distribuidos en el municipio para atender a una población aproximada de 12.000 habitantes, combinando centros de primer nivel con médico y enfermera y postas con auxiliar de enfermería. ººvComo se documentó en el recorrido por distritos como Conda Baja, el desafío de la gestión social pasa por garantizar la continuidad en la dotación de insumos médicos, sostener las campañas preventivas junto al programa SAFCI y superar las distancias geográficas que separan a las comunidades rurales de los centros de referencia regional."
+        },
+        {
+          "type": "paragraph",
+          "text": "Identidad cultural y turismo sostenible La dimensión cultural y turística constituye el tercer pilar de la cartera dirigida por Wilber Cano Franco. Cada uno de los cinco distritos aporta un componente propio a la identidad del municipio: desde el complejo arqueológico de Incallajta en Chillijchi y el legado precolombino de Chimboata hasta la arquitectura colonial y republicana del centro poblado de Pocona, los paisajes de altura de Huayapacha y las festividades comunitarias de Conda Baja."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tras el ordenamiento institucional mediante el cual el Gobierno Autónomo Municipal asumió la administración directa de los espacios turísticos estratégicos, el reto hacia adelante consiste en convertir el patrimonio histórico y natural en un motor de desarrollo local ordenado, con servicios básicos e información adecuada para los visitantes."
+        },
+        {
+          "type": "paragraph",
+          "text": "CRONOGRAMA OFICIAL DE ACTIVIDADES (21 Y 22 DE NOVIEMBRE DE 2026) Sábado 21 — 19:00 - Desfile de teas Frontis del Gobierno Autónomo Municipal de Pocona Sábado 21 — 20:00 - Elección de la Ñusta y presentación de danzas y actividades culturales Cancha de la Plaza Quewiñal Pocona Sábado 21 — 21:30 - Noche cultural y confraternización Cancha de la Plaza Quewiñal Pocona Sábado 21 — 00:00 - Juegos pirotécnicos Plaza Quewiñal de Pocona Domingo 22 — 06:00 - Misa de tedeum Templo San Francisco de Asís Domingo 22 — 07:30 - Iza de la bandera y entrega de la ofrenda floral Cancha de la Plaza Quewiñal Pocona Domingo 22 — 09:00 - Sesión de honor Salón de reunión del Concejo Municipal Domingo 22 — 10:00 - Desfile cívico, escolar e institucional Concentración: Dirección Distrital de Educación Domingo 22 — 11:30 - Presentación demostrativa de Bandas Estudiantiles y entrega de incentivos (Material de música, Bachillerato Técnico Humanístico y premios a ganadores del campeonato de futsal) Gobierno Autónomo Municipal de Pocona Domingo 22 — 12:30 - Almuerzo de confraternización Gobierno Autónomo Municipal de Pocona AGENDA PROTOCOLAR • 120 AÑOS DE POCONA (1906–2026) Programa oficial y rol de desfile: dos jornadas cívicas y culturales por los 120 años de Pocona El sábado 21 y domingo 22 de noviembre de 2026 concentran el desfile de teas, la misa de tedeum, la sesión de honor y el desfile cívico institucional. — Unidades educativas, centrales agrarias, juntas vecinales e instituciones integran el orden de ingreso."
+        },
+        {
+          "type": "paragraph",
+          "text": "El Gobierno Autónomo Municipal de Pocona estableció el programa oficial de actividades protocolares, cívicas y culturales para conmemorar los 120 años de creación municipal durante las jornadas del sábado 21 y domingo 22 de noviembre de 2026, convocando a autoridades, unidades educativas, organizaciones sindicales, juntas vecinales e instituciones del territorio. Sábado 21: noche cultural y desfile de teas La programación conmemorativa abre la noche del sábado 21 de noviembre a las 19:00 con el tradicional desfile de teas desde el frontis del Gobierno Autónomo Municipal de Pocona."
+        },
+        {
+          "type": "paragraph",
+          "text": "A partir de las 20:00, la actividad se traslada a la cancha de la Plaza Quewiñal de Pocona con la elección de la Ñusta y presentaciones de danzas y expresiones culturales. La velada continúa desde las 21:30 con la noche cultural y confraternización en el mismo escenario, culminando a la medianoche (00:00) con el espectáculo de juegos pirotécnicos en la Plaza Quewiñal."
+        },
+        {
+          "type": "paragraph",
+          "text": "Domingo 22: actos centrales y desfile cívico La jornada central del domingo 22 de noviembre comienza a las 06:00 con la misa de tedeum en el Templo San Francisco de Asís, seguida a las 07:30 por la iza de la bandera y la entrega de la ofrenda floral en la cancha de la Plaza Quewiñal. A las 09:00 se instala la sesión de honor en el salón de reuniones del Concejo Municipal."
+        },
+        {
+          "type": "paragraph",
+          "text": "Desde las 10:00 se desarrolla el desfile cívico, escolar e institucional con concentración en la Dirección Distrital de Educación, para cerrar a las 11:30 con la presentación demostrativa de bandas estudiantiles, la entrega de material de música, incentivos al Bachillerato Técnico Humanístico y premiación del campeonato de futsal, antes del almuerzo de confraternización a las 12:30. ROL OFICIAL DE INGRESO AL DESFILE 1."
+        },
+        {
+          "type": "paragraph",
+          "text": "Autoridades e Instituciones Base: Autoridades Nacionales, Departamentales, Municipales, Policía Boliviana, Eclesiásticas e invitados de Honor; Personal técnico y administrativo del Gobierno Autónomo Municipal de Pocona; Red de Salud Pocona; Dirección Distrital de Educación de Pocona. 2. Unidades Educativas: - Núcleo Educativo Chimboata (U.E. Daniel Sánchez Bustamante) - Taller Don Bosco - Núcleo Educativo Huayapacha (U.E. Don Esteban Arce) - Núcleo Educativo Cocapata (U.E. 23 de Marzo) - Centro de Educación Alternativa - Núcleo Educativo Monte Puncu (U.E. 6 de Junio) - Núcleo Educativo Lope Mendoza (U.E."
+        },
+        {
+          "type": "paragraph",
+          "text": "Víctor Paz Estenssoro) - Unidad Educativa San Francisco de Asís - Núcleo Educativo Laimiña (U.E. Julio Guardia Sandoval) - Núcleo Educativo Conda Baja (U.E. Ismael Montes) - Núcleo Educativo Phuyuhasi (U.E. 2 de Agosto) 3."
+        },
+        {
+          "type": "paragraph",
+          "text": "Transporte y Organizaciones Sociales / Sindicales: - Sindicato de Auto Transporte Pocona - Central Regional Huayapacha: Sub Central Huayapacha, - Sub Central Lope Mendoza, Sub Central Pilapata, Sub Central Phuyu Huasi y Junta Vecinal. - Central Regional Monte Punku - Yungas de Vandiola: Sub Central Yuraj Molino, Sub Central Chiuchi, Sub Central K’ellu Mayu y Sub Central Arepucho. - Central Regional Pocona Valles Hombres y Mujeres: Sub Central Pampa Lopa, Sub Central Incallajta, Sub Central Jatun Pampa, Sub Central Wayllapampa, Sub Central Tranca, Sub Central Chaqueli, Sub Central Conda, Sub Central Mauka Pocona, Sub Central Laimiña, Sub Central Tablón Julpe y Sub Central Arepucho. 4."
+        },
+        {
+          "type": "paragraph",
+          "text": "Representación Vecinal, Productiva y Religiosa: Junta Vecinal de Pocona; Asociación de Regantes; Asociaciones; Instituciones; Iglesias Evangélicas del Distrito de Pocona; Otros. Fuente oficial: Documento institucional PRESENTACION.docx — Gobierno Autónomo Municipal de Pocona."
+        }
+      ],
+      "media": []
+    },
+    {
+      "id": 10,
+      "slug": "conda-baja-se-convierte-en-pista-de-carreras-con-motos-preparadas-a-pulso",
+      "title": "Conda Baja se convierte en pista de carreras con motos preparadas a pulso",
+      "subtitle": null,
+      "excerpt": "Pilotos locales y visitantes llenaron las calles del distrito en una competencia organizada en pocos días.",
+      "category": "cultura",
+      "category_name": "Cultura",
+      "format": "chronicle",
+      "language": "es",
+      "page_start": 11,
+      "page_end": 11,
+      "display_order": 10,
+      "is_featured": false,
+      "published_at": "2026-11-22T12:00:00-04:00",
+      "date": "Noviembre de 2026",
+      "date_time": "2026-11-22",
+      "reading_time": 4,
+      "image": "/images/pocona/page-11-x91.webp",
+      "image_alt": "Imagen de Pocona en la edición La Sansi, página 11.",
+      "image_credit": "La Sansi · Comunicación Social UMSS · 2026",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "“Conda Baja se convierte en pista de carreras con motos preparadas a pulso y pilotos llegados desde Mizque” Convocada con tres días de anticipación, la prueba tomó calles y accesos del poblado sin división estricta por cilindradas, con máquinas modificadas por los propios corredores. — La llegada de pilotos de Mizque y el atractivo de cascos, llantas y efectivo alimentan el semillero tuerca del Cono Sur."
+        },
+        {
+          "type": "paragraph",
+          "text": "Durante la jornada de competencia, Conda Baja dejó atrás su ritmo cotidiano y transformó sus propias calles y accesos hacia la carretera en una pista de carreras abierta al público. Con el rugido de los motores marcando el pulso del día y pilotos llegados desde Mizque y comunidades vecinas, la prueba de motocross se consolidó como la cita deportiva central de esta edición especial en el distrito."
+        },
+        {
+          "type": "paragraph",
+          "text": "Más allá del espectáculo, la competencia reflejó el ingenio mecánico de los corredores locales y regionales, quienes preparan sus propias máquinas para responder a un trazado exigente de tierra y velocidad. Las calles de Conda Baja hechas circuito De acuerdo con el organizador y referente local Mito Pardo, la carrera se puso en marcha con una convocatoria lanzada apenas tres días antes del evento."
+        },
+        {
+          "type": "paragraph",
+          "text": "Para dar cabida a la prueba, distintos tramos de las calles de Conda Baja y su conexión con la ruta principal se convirtieron en el circuito donde vecinos y visitantes siguieron de cerca cada manga. Pese al corto margen de difusión, la respuesta en pista evidenció MOTOCROSS foto- redacción.jpg DEPORTE Y CANTERA REGIONAL • MOTOCROSS EN CONDA BAJA el arrastre que mantiene el motociclismo en la zona, logrando reunir a una nutrida grilla de competidores locales y visitantes atraídos por el trazado y el nivel de la premiación."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Llegaron corredores desde Mizque; aquí se entregan los mejores premios de la zona para incentivar a nuestros pilotos” — Mito Pardo, organizador del motocross en Conda Baja. Mecánica propia y corredores sin barrera de cilindrada Una de las particularidades de la jornada estuvo en la configuración de las máquinas: en pista ya no rige una separación rígida por cilindradas tradicionales, por lo que los propios pilotos realizan sus arreglos, adaptaciones y puesta a punto mecánica sobre sus motocicletas para afrontar los recorridos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ese trabajo artesanal convierte cada participación en una prueba doble —de destreza al manubrio y de preparación mecánica— que permite ampliar la cantidad de competidores en largada y medir fuerzas de igual a igual en terreno natural. Equipamiento técnico y repuestos en la premiación A diferencia de torneos que se limitan a distinciones simbólicas, la organización apostó por entregar insumos de uso real para el motociclismo de competición."
+        },
+        {
+          "type": "paragraph",
+          "text": "Entre los premios distribuidos en la mesa principal destacaron: ECONOMÍA DIRECTA EN LA SUBCENTRAL Desde la Dirección de Desarrollo Productivo y Medio Ambiente del Gobierno Autónomo Municipal de Pocona, su titular Rómer Paití explicó que el objetivo principal de esta decimosexta edición es que los comunarios muestren la variedad de su cosecha y dinamicen el consumo interno."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Se busca que la gente de la subcentral Conda Baja demuestre su producción agrícola y frutícola COSECHA LOCAL Y ESCAPARATE PRODUCTIVO Sobre las mesas y aguayos de exposición destacan variedades de papa, tubérculos, cereales y frutales de temporada que sostienen la economía rural de Conda Baja."
+        },
+        {
+          "type": "paragraph",
+          "text": "Para los productores, la muestra permite EL CONTRASTE ENTRE LA FERIA Y LA GESTIÓN DISTRITAL Mientras la muestra agroproductiva —y el movimiento paralelo del motocross en el sector— concentra a las familias y activa el comercio local durante la jornada, en el distrito persiste el reclamo por la falta de continuidad ● Seguridad e indumentaria: Cascos de competición con normas vigentes, gafas antiparras de protección y camisetas técnicas de motocross. ● Repuestos e insumos mecánicos: Llantas nuevas de competición, cámaras y repuestos generales para motocicleta. ● Reconocimientos y estímulos: Trofeos, medallas con cinta tricolor, gorras conmemorativas de Motociclismo Conda Baja y premios en efectivo para los ganadores."
+        },
+        {
+          "type": "paragraph",
+          "text": "PRODUCCIÓN Y MERCADO LOCAL • SUBCENTRAL CONDA BAJA LA XVI FERIA AGROPRODUCTIVA DE CONDA BAJA ACTIVA EL INTERCAMBIO DIRECTO DE COSECHAS Y PROYECTA HASTA 1.200 BOLIVIANOS POR FAMILIA MOTOCROSS foto- redacción.jpg y genere economía entre la misma población” — Rómer Paití, director de Desarrollo Productivo y Medio Ambiente de Pocona."
+        },
+        {
+          "type": "paragraph",
+          "text": "De acuerdo con las estimaciones municipales recogidas durante la actividad, la feria proyecta un movimiento económico de entre 1.000 y 1.200 bolivianos por familia participante, impulsado por la venta directa en los puestos instalados por las comunidades. medir precios, intercambiar semillas y productos entre zonas cercanas y visibilizar el trabajo agrícola frente a quienes llegan desde otros puntos del municipio y de la carretera troncal. institucional tras la suspensión de la subalcaldía."
+        },
+        {
+          "type": "paragraph",
+          "text": "El desafío para los productores de Conda Baja sigue siendo que el impulso comercial de una feria anual se traduce en apoyo técnico, riego y mercados permanentes durante todo el año. El Cono Sur como cantera de futuros campeones La presencia de pilotos procedentes de Mizque — municipio con reconocida tradición en rally y motociclismo dentro del eje Totora–Mizque–Aiquile— refuerza la integración deportiva de la región. Sostener este tipo de encuentros y dotar de espacios seguros a los corredores locales permite mantener viva la afición deportiva en el distrito."
+        }
+      ],
+      "media": [
+        {
+          "path": "/images/pocona/page-11-x93.webp",
+          "alt_text": "Imagen de Pocona en la edición La Sansi, página 11.",
+          "caption": "La Sansi en Pocona · 120 años"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "slug": "vida-comunitaria-organizacion-social-y-desarrollo-en-los-distritos",
+      "title": "Vida comunitaria: organización social y desarrollo en los distritos",
+      "subtitle": null,
+      "excerpt": "Las comunidades sostienen redes de trabajo y participación que conectan producción, cultura y servicios.",
+      "category": "territorio",
+      "category_name": "Territorio",
+      "format": "reportage",
+      "language": "es",
+      "page_start": 12,
+      "page_end": 12,
+      "display_order": 11,
+      "is_featured": false,
+      "published_at": "2026-11-22T12:00:00-04:00",
+      "date": "Noviembre de 2026",
+      "date_time": "2026-11-22",
+      "reading_time": 5,
+      "image": "/images/pocona/page-12-x98.webp",
+      "image_alt": "Imagen de Pocona en la edición La Sansi, página 12.",
+      "image_credit": "La Sansi · Comunicación Social UMSS · 2026",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Parcela agrícola en Pocona, vinculada a la actividad productiva y comunitaria del municipio. — Foto: Archivo de redacción.jpg Las organizaciones agrarias, la Asociación de Regantes, las juntas vecinales y el transporte sindicalizado sostienen la deliberación en los cinco distritos. — La coordinación entre las bases y el Gobierno Autónomo Municipal define la gobernabilidad al cumplir 120 años. En el Municipio de Pocona, la toma de decisiones públicas trasciende las oficinas administrativas y los actos protocolares."
+        },
+        {
+          "type": "paragraph",
+          "text": "A 120 años de creación municipal, la fiscalización social, la gestión del territorio y la priorización de obras en los distritos de Pocona, Chillijchi, Conda Baja, Chimboata y Huayapacha se apoyan en una estructura sindical agraria, vecinal y sectorial con presencia activa en cada comunidad."
+        },
+        {
+          "type": "paragraph",
+          "text": "MAPA DE LAS CENTRALES REGIONALES De acuerdo con la nómina oficial de representación social registrada en la documentación del Gobierno Autónomo Municipal de Pocona, la organicidad campesina del municipio se estructura en tres centrales regionales que agrupan a veinte subcentrales a lo largo de sus valles, alturas y yungas: ● Central Regional Huayapacha: Reúne a las subcentrales de Huayapacha, Lope Mendoza, Pilapata, Phuyu Huasi y su Junta Vecinal, articulando el corredor productivo ubicado a 117 kilómetros de Cochabamba. ● Central Regional Monte Punku - Yungas de Vandiola: Integra a las subcentrales de Yuraj Molino, Chiuchi, K’ellu Mayu y Arepucho, enlazando el eje carretero donde funciona la sede administrativa municipal con la zona de transición hacia los yungas. ● Central Regional Pocona Valles TRES CENTRALES Y VEINTE SUBCENTRALES: ASÍ SE ARTICULA EL PODER COMUNITARIO EN POCONA POLÍTICA • ORGANIZACIÓN SINDICAL Y PODER COMUNITARIO Hombres y Mujeres: Constituye el bloque más amplio en cobertura geográfica, con once subcentrales: Pampa Lopa, Incallajta, Jatun Pampa, Wayllapampa, Tranca, Chaqueli, Conda, Mauka Pocona, Laimiña, Tablón Julpe y Arepucho."
+        },
+        {
+          "type": "paragraph",
+          "text": "REGANTES, VECINOS Y TRANSPORTE EN LA GESTIÓN LOCAL Junto a las centrales agrarias, la deliberación cívica y productiva de Pocona incorpora organizaciones sectoriales con incidencia directa en los servicios básicos y la economía cotidiana. En la capital histórica opera la Junta Vecinal de Pocona, mientras que en el ámbito hídrico interviene la Asociación de Regantes, instancia decisiva para distribuir y resguardar el agua destinada a la agricultura familiar."
+        },
+        {
+          "type": "paragraph",
+          "text": "En este entramado participan también el Sindicato de Auto Transporte Pocona —junto con las líneas intercomunales que enlazan el municipio con Cochabamba—, asociaciones productivas, instituciones locales e iglesias evangélicas del distrito, actores que encabezan los actos cívicos y participan en las asambleas distritales. DEL MANEJO COMUNAL A LA COORDINACIÓN INSTITUCIONAL En la dinámica política del municipio, el vínculo entre dirigencias sindicales, subalcaldías distritales y el ejecutivo municipal resulta determinante para canalizar proyectos y ordenar competencias sobre los espacios públicos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Como se constató durante la cobertura en Conda Baja a partir del testimonio del exsubalcalde Gerardo Jiménez Piérola, la municipalidad impulsó acuerdos de reordenamiento administrativo para delimitar responsabilidades: entre ellos, el traspaso de atractivos como Incallajta —que pasaron de la administración de la subcentral al Gobierno Autónomo Municipal tras estudios técnicos con universidades— y la concertación continua con las bases para atender demandas viales, de riego y equipamiento."
+        },
+        {
+          "type": "paragraph",
+          "text": "GOBERNABILIDAD EN EL ANIVERSARIO MUNICIPAL Al conmemorarse el 120 aniversario este 22 de noviembre de 2026, la articulación entre la democracia comunitaria de las centrales agrarias y la gestión institucional del Gobierno Autónomo Municipal de Pocona constituye el eje de estabilidad política de la tercera sección de la Provincia Carrasco. Desde las asambleas de base hasta las sesiones del Concejo Municipal, esa red de representación asegura que las prioridades de inversión, patrimonio e infraestructura respondan a las necesidades concretas de cada distrito."
+        },
+        {
+          "type": "paragraph",
+          "text": "AGUA Y SANEAMIENTO RURAL • ARTICULACIÓN COMUNITARIA EN POCONA Agua para la vida y la producción: el trabajo conjunto de regantes, comunidades, Water For People y Mosoj Kawsay En las comunidades rurales de Pocona, la gestión del recurso hídrico articula a la Asociación de Regantes, las subcentrales y aliados técnicos en agua y saneamiento. — Sostener los sistemas comunitarios exige mantenimiento y corresponsabilidad local."
+        },
+        {
+          "type": "paragraph",
+          "text": "En un municipio eminentemente agrícola como Pocona, el acceso al agua constituye el eje que sostiene tanto la salud de las familias en los centros poblados y comunidades como la productividad de las parcelas de papa, trigo, maíz y frutales. Al cumplir 120 años de vida municipal, la gestión del recurso hídrico y del saneamiento rural refleja una estrecha articulación entre la organización comunitaria local y la cooperación técnica especializada."
+        },
+        {
+          "type": "paragraph",
+          "text": "El valor estratégico del agua en los cinco distritos De acuerdo con la estructura territorial y productiva del Gobierno Autónomo Municipal de Pocona, la distribución del agua atraviesa realidades diversas en los distritos de Pocona, Chillijchi, Conda Baja, Chimboata y Huayapacha. Mientras las zonas altas y de valle dependen de fuentes de captación, vertientes y sistemas de conducción para asegurar el riego agrícola, los núcleos escolares y establecimientos de la Red de Salud requieren suministro continuo de agua segura y condiciones adecuadas de saneamiento básico."
+        },
+        {
+          "type": "paragraph",
+          "text": "En este escenario, la Asociación de Regantes —reconocida entre las organizaciones cívicas y sectoriales activas del municipio— cumple una función central en la regulación de turnos, el cuidado de las tomas de agua y la resolución comunitaria de demandas hídricas. Articulación comunitaria: regantes y aliados técnicos Para fortalecer el acceso sostenible al agua potable y al saneamiento en el área rural, el trabajo de las comunidades y autoridades locales de Pocona se ha visto acompañado por la intervención técnica de organizaciones especializadas como Water For People y Mosoj Kawsay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Esta articulación interinstitucional combina la asistencia técnica, el fortalecimiento de capacidades locales y la sensibilización sanitaria con la participación activa de las bases comunitarias y los comités de agua, promoviendo modelos de gestión que no dependan únicamente de obras puntuales, sino de capacidades instaladas en el propio territorio. Sostenibilidad de los sistemas y reto de saneamiento Más allá de la construcción o ampliación de redes de agua y unidades sanitarias, la experiencia recogida en terreno demuestra que el principal desafío en las comunidades rurales radica en la operación y el mantenimiento a largo plazo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Al conmemorarse el 120 aniversario municipal este 22 de noviembre de 2026, consolidar la cultura del cuidado del agua, proteger las cabeceras de cuenca y sostener la alianza entre la Asociación de Regantes, las subcentrales agrarias, el Gobierno Autónomo Municipal de Pocona y aliados como Water For People y Mosoj Kawsay resulta fundamental para garantizar bienestar y resiliencia hídrica a las próximas generaciones. CLAVES DE GESTIÓN HÍDRICA Y SANEAMIENTO RURAL Organización local: Asociación de Regantes, comités de agua y subcentrales agrarias de los cinco distritos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cooperación técnica: Articulación con Water For People y Mosoj Kawsay en agua segura y saneamiento rural. Ejes prioritarios: Acceso domiciliario a agua potable, saneamiento en escuelas y centros de salud, y protección de fuentes hídricas. Sostenibilidad: Operación, mantenimiento comunitario y corresponsabilidad en el uso del recurso. Fuentes: Documento oficial PRESENTACION.docx (GAM Pocona) y cobertura territorial de Periodismo Digital 1 (UMSS)."
+        }
+      ],
+      "media": []
+    },
+    {
+      "id": 12,
+      "slug": "territorio-y-cronica-una-cobertura-de-los-cinco-distritos-de-pocona",
+      "title": "Territorio y crónica: una cobertura de los cinco distritos de Pocona",
+      "subtitle": null,
+      "excerpt": "La edición recorre las comunidades y muestra las distancias, paisajes y desafíos que forman el municipio.",
+      "category": "territorio",
+      "category_name": "Territorio",
+      "format": "chronicle",
+      "language": "es",
+      "page_start": 13,
+      "page_end": 13,
+      "display_order": 12,
+      "is_featured": false,
+      "published_at": "2026-11-22T12:00:00-04:00",
+      "date": "Noviembre de 2026",
+      "date_time": "2026-11-22",
+      "reading_time": 3,
+      "image": "/images/pocona/page-13-x106.webp",
+      "image_alt": "Imagen de Pocona en la edición La Sansi, página 13.",
+      "image_credit": "La Sansi · Comunicación Social UMSS · 2026",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Cinco distritos y un mismo territorio: radiografía geográfica y distancias del municipio de Pocona Pocona, Chillijchi, Conda Baja, Chimboata y Huayapacha articulan la geografía rural en la Provincia Carrasco. — Las distancias desde Cochabamba marcan la conectividad y el movimiento productivo de cada distrito. La estructura político-territorial del Municipio de Pocona, en la Provincia Carrasco del departamento de Cochabamba, se organiza en cinco distritos que reúnen distintas altitudes, vocaciones productivas y referentes históricos."
+        },
+        {
+          "type": "paragraph",
+          "text": "A 120 años de su creación municipal, comprender cómo se distribuyen estas cinco jurisdicciones internas permite dimensionar tanto su diversidad agrícola y cultural como los desafíos de integración vial. Articulación territorial en Carrasco De acuerdo con la delimitación institucional del Gobierno Autónomo Municipal de Pocona, la jurisdicción comprende los distritos de Pocona, Chillijchi (registrado también en los documentos oficiales como Chilijchi), Conda Baja, Chimboata y Huayapacha. Cada uno cumple un rol específico dentro del tejido social, sindical y productivo del municipio."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mientras el distrito de Pocona concentra la referencia histórica y cultural de la capital tradicional del municipio, los demás distritos articulan subcentrales agrarias, núcleos educativos y zonas de producción que sostienen el movimiento económico cotidiano en la región. Vocaciones productivas y patrimoniales El perfil de cada distrito TERRITORIO Y COMUNIDADES • 120 AÑOS DE POCONA Puente colgante en el distrito de Arepucho. — Foto: Archivo GAM Pocona responde a sus propias características geográficas y culturales registradas en los antecedentes municipales: Pocona: Destaca por su perfil productivo, cultural y turístico dentro de la jurisdicción."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chillijchi: Se distingue como zona productora de trigo y por albergar el complejo arqueológico de las ruinas de Incallajta. Conda Baja: Combina actividad agrícola y frutícola con vocación cultural, turística y avícola. Chimboata: Sobresale por su legado histórico precolombino y su identidad cultural. Huayapacha: Se consolida como zona productora de papa de excelencia en sus diferentes variedades, además de contar con atractivo cultural y turístico."
+        },
+        {
+          "type": "paragraph",
+          "text": "Distancias y conectividad desde la capital departamental La ubicación geográfica de los cinco distritos respecto a la ciudad de Cochabamba evidencia un arco territorial situado entre los 117 y los 144 kilómetros de distancia: Huayapacha es el punto GUÍA OFICIAL DE LOS 5 DISTRITOS más cercano a la capital departamental (117 km), seguido por Chillijchi (120 km), Chimboata (130 km), Pocona (140 km) y Conda Baja (144 km). Esta dispersión explica la importancia estratégica de los caminos vecinales y del transporte intercomunal para conectar las comunidades con los mercados y servicios públicos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cañón de Yana Qaqa en el municipio de Pocona. — Foto: Archivo GAM Pocona. CRÓNICA DE ESTADÍA • VIDA COTIDIANA EN CONDA BAJA UN DÍA ENTRE CALLES DE TIERRA, FERIA Y PESCADO GATO EN CONDA BAJA Lejos de las cartas turísticas tradicionales, la estadía en el distrito muestra un ritmo cotidiano marcado por la fruta fresca, la comida sencilla de río, el comercio llegado de afuera y el trato cercano entre vecinos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Estar en Conda Baja durante una jornada de actividad comunitaria es percibir de inmediato dos tiempos que conviven en el mismo espacio: el bullicio de quienes se encuentran en la calle y el pulso sereno de un pueblo donde cada movimiento exige previsión. Desde las primeras horas de llegada, el ambiente se siente directo y sin rodeos, marcado por el saludo rápido, las conversaciones en voz alta y la familiaridad de quienes se conocen por nombre y apellido."
+        },
+        {
+          "type": "paragraph",
+          "text": "ENTRE EL COMERCIO EXTERNO Y EL MODO DE COMER El recorrido por el poblado deja ver con claridad cómo se abastece la vida diaria del distrito. Junto a los productos agrícolas locales, buena parte del movimiento comercial gira en torno a mercadería llegada desde afuera: puestos con ropa, zapatos, chamarras, canguros, poleras y diversos enseres que atraen la atención de las familias durante la jornada. Esa misma sencillez se refleja a la hora de buscar qué comer."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quien llega esperando una oferta amplia de restaurantes o platos típicos de valle encuentra una realidad distinta: fuera de la fruta fresca salida de los huertos locales, lo más característico del lugar es el pescado de río que los propios pobladores llaman «pescado gato» (bagre), preparado sin adornos y ligado al entorno fluvial del distrito."
+        },
+        {
+          "type": "paragraph",
+          "text": "LO QUE QUEDA TRAS CERRAR LA JORNADA Cuando cae la tarde y el movimiento empieza a aquietarse, la estadía deja una impresión clara sobre la escala real del lugar: un territorio con identidad marcada y hospitalidad genuina, pero con ritmos condicionados por la distancia, la falta de hospedaje y los horarios de retorno. Quien pasa el día allí no se lleva solo datos anotados en la libreta, sino el sabor y la imagen real de Conda Baja."
+        }
+      ],
+      "media": [
+        {
+          "path": "/images/pocona/page-13-x107.webp",
+          "alt_text": "Imagen de Pocona en la edición La Sansi, página 13.",
+          "caption": "La Sansi en Pocona · 120 años"
+        },
+        {
+          "path": "/images/pocona/page-13-x109.webp",
+          "alt_text": "Imagen de Pocona en la edición La Sansi, página 13.",
+          "caption": "La Sansi en Pocona · 120 años"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "slug": "obras-publicas-infraestructura-y-mejoras-que-espera-la-poblacion",
+      "title": "Obras públicas: infraestructura y mejoras que espera la población",
+      "subtitle": null,
+      "excerpt": "Caminos, servicios y planificación territorial aparecen como prioridades para integrar a Pocona.",
+      "category": "territorio",
+      "category_name": "Territorio",
+      "format": "news",
+      "language": "es",
+      "page_start": 14,
+      "page_end": 14,
+      "display_order": 13,
+      "is_featured": false,
+      "published_at": "2026-11-22T12:00:00-04:00",
+      "date": "Noviembre de 2026",
+      "date_time": "2026-11-22",
+      "reading_time": 5,
+      "image": "/images/pocona/page-14-x114.webp",
+      "image_alt": "Imagen de Pocona en la edición La Sansi, página 14.",
+      "image_credit": "La Sansi · Comunicación Social UMSS · 2026",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Obras millonarias y proyectos frenados en Conda: la suspensión de la subalcaldía paraliza obras y deja sin coordinación al distrito La inversión de 9 millones en riego no llega aún a las parcelas de 220 afiliados. — Dos tinglados, un enmallado escolar y el camino troncal siguen pendientes tras la renuncia de Gerardo Jiménez Piérola. A pocos meses de su renuncia, el balance de gestión en el distrito Conda Baja deja un contraste evidente entre las inversiones ejecutadas en riego y las obras que quedaron paralizadas tras la suspensión de la subalcaldía."
+        },
+        {
+          "type": "paragraph",
+          "text": "El exsubalcalde de Conda Baja, Gerardo Jiménez Piérola, aseguró que durante su administración se impulsaron proyectos de impacto en caminos y riego, pero advirtió que la falta de una autoridad distrital en funciones mantiene congelada la gestión local. La situación del distrito refleja uno de los principales retos administrativos de Pocona en su aniversario: sostener la continuidad de las obras públicas y la coordinación con las comunidades cuando existen vacíos de representación local."
+        },
+        {
+          "type": "paragraph",
+          "text": "Riego concluido, pero sin llegar a todas las parcelas Entre las obras de mayor presupuesto de su gestión, Jiménez Piérola destacó el sistema de riego Larimarca, Gagahuasi, Pampa Grande y Canapata, ejecutado con un monto cercano a los nueve millones de bolivianos y una tubería de 12 pulgadas a lo largo de 14 kilómetros para beneficiar a tres sindicatos agrarios, 166 hectáreas y 220 afiliados. DISTRITO CONDA BAJA • BALANCE DE GESTIÓN Gerardo Jiménez Piérola — Foto Redacción."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sin embargo, la exautoridad reconoció que, aunque la obra figura concluida, el agua todavía no llega hasta los terrenos de los productores. En contraste, señaló que el sistema de riego tecnificado de la subcentral Ch’aqueli —ejecutado con una inversión de 3,5 millones de bolivianos, incluido medio millón de contraparte municipal— sí quedó concluido y equipado con aspersores, motobombas y carpas mediante el Programa de Alianzas Rurales (PAR). A ello sumó la dotación de sistemas de agua potable y tanques en distintas comunidades gracias al trabajo conjunto con las instituciones Water For People y Mosoj Causay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Proyectos pendientes y el freno por la suspensión del cargo La salida de Jiménez Piérola dejó también una lista de trabajos sin concluir o sin inicio de ejecución. Entre ellos figuran dos tinglados pendientes en Challumayu y Ch’aqueli, un proyecto de enmallado de 100.000 bolivianos para la Unidad Educativa Ismael Montes cuya compra aún no se concretó, y el ensanchamiento del camino troncal que debía ejecutarse con maquinaria de la Gobernación y combustible municipal."
+        },
+        {
+          "type": "paragraph",
+          "text": "Para el exsubalcalde, el freno responde directamente a la acefalía en la subalcaldía de Conda, luego de que la persona elegida para asumir el cargo no cumpliera con los requisitos exigidos para ejercer la función. “Por falta de la subalcaldía no hay mucha gestión para el distrito; ahí se han quedado congeladas todas las obras. Como distrito Conda está castigado, le han suspendido la subalcaldía y no hay ni uno que entre”, señaló Gerardo Jiménez Piérola."
+        },
+        {
+          "type": "paragraph",
+          "text": "Turismo municipal y el reto de retener a los jóvenes Otro de los cambios defendidos por la exautoridad es el paso de la administración de las zonas turísticas a manos de la Alcaldía de Pocona, luego de estudios técnicos realizados junto a universidades. Según explicó, anteriormente la subcentral administraba atractivos como Incallajta y el entorno del parque eólico, pero solicitaba recursos municipales para mantenimiento sin que los ingresos ingresaran a las arcas de la Alcaldía."
+        },
+        {
+          "type": "paragraph",
+          "text": "Con la administración municipal actual, afirmó que se sostiene el mantenimiento de Incallajta, los eólicos y otros sitios del distrito como las cataratas de Larimarca, Inti Wasi y Uma Jalanta en Aya Uma. Finalmente, Jiménez Piérola advirtió que la ausencia de una subalcaldía también debilita la organización de las ferias y actividades deportivas locales, herramientas que con gestión continua ayudan a sostener la dinámica comunitaria y a evitar que los jóvenes abandonen el distrito."
+        },
+        {
+          "type": "paragraph",
+          "text": "GESTIÓN MUNICIPAL • OBRAS PÚBLICAS E INFRAESTRUCTURA Caminos, riego y equipamiento en Pocona: el reto de sostener la infraestructura al cumplir 120 años Desde la Dirección de Obras Públicas, encabezada por el Arq. Faddy Anaya Quiroga, se articula el frente físico del municipio. — Sistemas de riego, caminos vecinales y obras pendientes marcan el balance en los cinco distritos."
+        },
+        {
+          "type": "paragraph",
+          "text": "En un municipio de cinco distritos y geografía diversa como Pocona —donde las distancias desde Cochabamba van desde los 117 kilómetros en Huayapacha hasta los 144 kilómetros en Conda Baja—, la infraestructura física determina no solo la movilidad diaria y la actividad productiva, sino también la percepción concreta de la gestión pública. Al conmemorarse los 120 años de creación municipal, el área de Obras Públicas enfrenta el desafío de dar continuidad técnica a proyectos de riego, vialidad y equipamiento comunitario."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cartera de obras públicas y ejes de intervención Dentro de la estructura ejecutiva del Gobierno Autónomo Municipal de Pocona, presidido por el alcalde Lic. Cupertino Montaño Olivera, la Dirección de Obras Públicas figura a cargo del Arq. Faddy Anaya Quiroga según el listado consignado en el documento institucional PRESENTACION.docx (sujeto a verificación de vigencia administrativa actual), con coordinación operativa vinculada a la sede administrativa municipal en el Mercado Monte Puncu."
+        },
+        {
+          "type": "paragraph",
+          "text": "En el marco del 120 aniversario, la infraestructura municipal se vincula tanto con la adecuación y mantenimiento de los espacios donde se desarrollan las jornadas cívicas y culturales —como la cancha de la Plaza Quewiñal, el entorno del Templo San Francisco de Asís y las instalaciones del Gobierno Autónomo Municipal— como con las demandas permanentes de conectividad y servicios en las comunidades. Riego, caminos y contrastes en el territorio El recorrido territorial realizado durante la cobertura muestra que el desarrollo físico de Pocona avanza con ritmos desiguales entre comunidades y distritos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Por un lado, se destacan iniciativas orientadas a mejorar la producción agrícola y el acceso al agua —como sistemas de riego y apoyo a la producción rural— que buscan ampliar la frontera cultivable y tecnificar el aprovechamiento hídrico. Por otro lado, la observación directa en el terreno evidencia que persisten brechas visibles: tramos camineros de tierra o ripio expuestos a lluvias y desgaste, infraestructuras comunitarias o deportivas que requieren mantenimiento constante y proyectos locales que enfrentan demoras administrativas o de coordinación interinstitucional antes de beneficiar plenamente a los usuarios."
+        },
+        {
+          "type": "paragraph",
+          "text": "Continuidad administrativa y desafíos en los cinco distritos A 120 años de su reconocimiento como tercera sección de la Provincia Carrasco el 22 de noviembre de 1906, el balance en materia de infraestructura pone en primer plano la necesidad de asegurar continuidad administrativa, seguimiento técnico y presupuesto oportuno en cada distrito."
+        },
+        {
+          "type": "paragraph",
+          "text": "Para el Gobierno Autónomo Municipal de Pocona y la Dirección de Obras Públicas, consolidar caminos estables, sistemas de riego operativos y espacios públicos bien mantenidos será clave para que la celebración del centésimo vigésimo aniversario se traduzca en mejoras duraderas para las familias de todo el municipio. Fuentes: Documento institucional GAM Pocona."
+        }
+      ],
+      "media": []
+    },
+    {
+      "id": 14,
+      "slug": "medio-ambiente-energia-eolica-y-ecologia-en-las-alturas",
+      "title": "Medio ambiente: energía eólica y ecología en las alturas",
+      "subtitle": null,
+      "excerpt": "El paisaje de Qollpana abre una conversación sobre energía limpia, conservación y gestión local.",
+      "category": "territorio",
+      "category_name": "Territorio",
+      "format": "reportage",
+      "language": "es",
+      "page_start": 15,
+      "page_end": 15,
+      "display_order": 14,
+      "is_featured": false,
+      "published_at": "2026-11-22T12:00:00-04:00",
+      "date": "Noviembre de 2026",
+      "date_time": "2026-11-22",
+      "reading_time": 5,
+      "image": "/images/pocona/page-15-x121.webp",
+      "image_alt": "Imagen de Pocona en la edición La Sansi, página 15.",
+      "image_credit": "La Sansi · Comunicación Social UMSS · 2026",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Las remesas que vuelven de Europa y cambian el rostro de los pueblos El dinero que Ismael trajo tras cinco años en Europa alcanzó para aliviar apuros en casa, pero no logró llenar el vacío de haber perdido a su madre hace tres años sin poder regresar."
+        },
+        {
+          "type": "paragraph",
+          "text": "A sus 24 años, este joven que salió del país apenas una semana después de graduarse como bachiller, empujado por el pasaje y el pasaporte que recibió de regalo de promoción, no pudo estudiar ni formarse como profesional, y ahora, ya con sus documentos en regla, planea volver a Italia para seguir trabajando y apoyar a su padre en el campo. Historias como la de Ismael muestran el peso económico y humano de la migración hacia Europa en los valles y zonas rurales del entorno cochabambino."
+        },
+        {
+          "type": "paragraph",
+          "text": "Las remesas sostienen a las familias y mueven la economía local, pero también dejan una huella visible en el paisaje cuando el dinero de afuera se traduce en nuevas construcciones y cambios rápidos en los pueblos. Cinco años lejos y una ausencia irreparable Apenas salió bachiller, Ismael cruzó el océano buscando un futuro mejor a través del trabajo. Durante cinco años estuvo lejos de su familia y de su círculo cercano, sin acceder a estudios superiores, pero enviando recursos para mejorar las condiciones de los suyos."
+        },
+        {
+          "type": "paragraph",
+          "text": "El golpe más duro llegó hace tres años, cuando falleció su madre. Al encontrarse indocumentado en el extranjero, no pudo viajar a despedirse ni acompañar a los suyos en ese momento, una herida que todavía pesa en su regreso. Jóvenes del Cono Sur, Europa y el peso de las remesas La salida de jóvenes en busca de mejores ingresos y condiciones laborales atraviesa buena parte de las trayectorias migratorias desde Bolivia hacia destinos tanto regionales como europeos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Las lecturas sobre los datos migratorios del Censo 2024 evidencian que la población joven de 18 a 29 años EDUCACIÓN Y SOCIEDAD • UNIDAD EDUCATIVA 23 DE MAYO concentra la mayor proporción de quienes emigran desde el país (por encima de la mitad en ambos sexos), mientras una parte importante de la migración boliviana se dirige hacia países del Cono Sur y otro segmento relevante hacia destinos europeos como Italia y España."
+        },
+        {
+          "type": "paragraph",
+          "text": "A escala nacional, el boletín IBCE Cifras (julio de 2026) reportó que entre enero y mayo de 2026 Bolivia recibió 460 millones de dólares en remesas familiares, con cerca del 90 % concentrado en el eje central integrado por Cochabamba, Santa Cruz y La Paz. En municipios de valle, altura y zonas del Cono Sur o del entorno de Pocona, esos envíos alivian carencias cotidianas y sostienen economías domésticas donde el empleo local resulta limitado."
+        },
+        {
+          "type": "paragraph",
+          "text": "El cemento, los pueblos y el contraste de Pocona Cuando quienes migran envían dinero para que sus padres trabajen la tierra y levanten vivienda, el impacto se nota rápido en la arquitectura de muchos pueblos. En zonas como Arbieto o en sectores del Cono Sur, el flujo de recursos externos ha impulsado cambios acelerados, con edificaciones de cemento y crecimientos desordenados que alteran la fisonomía tradicional. En Pocona, el choque visual es particular: conviven rastros de su historia colonial y republicana, construcciones tradicionales y avances de cemento que muchas veces rompen la armonía del entorno."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mirar cómo cambia el paisaje junto a las historias de quienes se van y regresan permite leer el desarrollo más allá de los ladrillos. Volver a Italia para sostener la tierra Ya con sus papeles en orden, Ismael mira otra vez hacia Italia, consciente de que el retorno no borra los años perdidos ni la ausencia de su madre. Su decisión responde a un compromiso práctico: generar más ingresos afuera para que su padre pueda seguir cultivando la tierra."
+        },
+        {
+          "type": "paragraph",
+          "text": "EL SUEÑO DE AGRONOMÍA QUE ESPERA DETRÁS DE LA PUERTA DE MARÍA EN POCONA A sus 17 años, cursa el último año de secundaria y busca ser profesional para apoyar a su familia. — El anhelo universitario choca con un mandato familiar que limita el horizonte de las mujeres. A sus 17 años, María cursa el último año en la Unidad Educativa 23 de Mayo de Pocona y guarda en silencio un objetivo claro: entrar a la universidad, estudiar agronomía y salir profesional para mejorar la vida de su familia."
+        },
+        {
+          "type": "paragraph",
+          "text": "En este municipio de 120 años de creación, donde la tierra y la historia marcan el paso de cada día, su deseo de formarse choca con una regla firme dentro de su casa sobre lo que debe ser y hacer una mujer. Lo que vive María retrata un dilema que se repite en distintas comunidades rurales: el choque entre las aspiraciones de estudio de las jóvenes y una mirada familiar que limita su horizonte."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mientras el lugar celebra su aniversario y habla de su futuro, muchas muchachas enfrentan barreras en su propio hogar para proyectarse más allá de las tareas domésticas. Estudiar para salir adelante En la Unidad Educativa 23 de Mayo, terminar el colegio representa para muchos estudiantes el momento de decidir hacia dónde ir. Para María, estudiar agronomía no es un capricho sino una forma concreta de aprender, capacitarse y aportar con mejores herramientas al bienestar de su familia. En su casa, en cambio, prevalece otra postura."
+        },
+        {
+          "type": "paragraph",
+          "text": "Su madre sostiene que las mujeres del lugar deben ser obedientes al Señor, seguir las Santas Escrituras y centrarse en casarse, atender al marido y cuidar a los hijos, bajo el mandato de su fe evangélica. El valor de las mujeres en juego Cuando a una joven se le pide renunciar a su formación profesional en nombre de un rol único, lo que se discute es el valor y el margen de decisión de las mujeres en la sociedad."
+        },
+        {
+          "type": "paragraph",
+          "text": "Reconocer su capacidad de estudiar, trabajar y crecer no resta valor a la familia; al contrario, amplía las posibilidades de que sus hogares estén mejor preparados. María lo sabe, aunque por ahora tenga que sostener ese anhelo en silencio frente a la postura de su madre. Un camino por abrir Al terminar la jornada escolar en Pocona, el regreso a casa devuelve a María a la rutina cotidiana y a la espera de una oportunidad real para estudiar. Su deseo de salir profesional en agronomía sigue ahí, esperando el momento de hacerse camino."
+        }
+      ],
+      "media": [
+        {
+          "path": "/images/pocona/page-15-x119.webp",
+          "alt_text": "Imagen de Pocona en la edición La Sansi, página 15.",
+          "caption": "La Sansi en Pocona · 120 años"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "slug": "juventud-protagonistas-del-futuro-de-pocona",
+      "title": "Juventud: protagonistas del futuro de Pocona",
+      "subtitle": null,
+      "excerpt": "Las nuevas generaciones buscan formación, trabajo y oportunidades sin perder el vínculo con su territorio.",
+      "category": "juventud",
+      "category_name": "Juventud",
+      "format": "profile",
+      "language": "es",
+      "page_start": 16,
+      "page_end": 16,
+      "display_order": 15,
+      "is_featured": false,
+      "published_at": "2026-11-22T12:00:00-04:00",
+      "date": "Noviembre de 2026",
+      "date_time": "2026-11-22",
+      "reading_time": 6,
+      "image": "/images/pocona/page-16-x132.webp",
+      "image_alt": "Imagen de Pocona en la edición La Sansi, página 16.",
+      "image_credit": "La Sansi · Comunicación Social UMSS · 2026",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Confección industrial, cocina y mecánica básica Práctica de revisión mecánica en taller automotriz, como referencia visual del eje de mecánica básica orientado a la inserción laboral juvenil. — Foto: Referencia vía Facebook / Cortesia Autoclínica. Una nota que dialoga con la historia de María y los retos de la juventud rural: talleres prácticos impulsados por el pedagogo Lic."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wilber Cano Franco buscan que los jóvenes no partan «de cero». — Si bien Pocona figura en los datos nacionales del BTH y registra antecedentes locales de formación técnica, la nómina escolar específica de estos tres talleres sigue sin constar en los registros públicos revisados."
+        },
+        {
+          "type": "paragraph",
+          "text": "Leer esta nota junto a la crónica de María —la joven de 17 años que cursa el último año en la Unidad Educativa 23 de Mayo de Pocona con el anhelo de formarse para salir adelante mientras enfrenta límites en su entorno familiar— permite colocar en el centro una pregunta decisiva para el futuro del municipio: ¿qué herramientas prácticas recibe la juventud antes de egresar del colegio o de emigrar?"
+        },
+        {
+          "type": "paragraph",
+          "text": "El espejo de María y el horizonte de los jóvenes El caso de María, al igual que el de otros jóvenes del área rural que buscan abrirse camino tras salir bachiller —como quienes emigran sin un oficio previo o sin continuidad en estudios superiores—, expone el peso que tienen las oportunidades de formación temprana. Cuando el acceso a carreras universitarias o a empleos estables es estrecho, contar con un saber técnico concreto puede marcar la diferencia entre partir «de cero» o disponer de una base laboral propia."
+        },
+        {
+          "type": "paragraph",
+          "text": "En ese cruce entre aspiración juvenil y realidad comunitaria se inscribe el impulso de talleres técnicos en los últimos años de secundaria, pensados para ofrecer alternativas concretas tanto a varones como a mujeres. Tres talleres prácticos con antecedente distrital El proyecto tiene un antecedente documentado hace aproximadamente cuatro años, cuando el actual Director de Desarrollo Humano, Cultura y Turismo de Pocona, Lic."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wilber Cano Franco —licenciado en Pedagogía y con experiencia previa como EDUCACIÓN Y JUVENTUD RURAL • FORMACIÓN PRÁCTICA EN POCONA Director Distrital de Educación en otra jurisdicción—, diseñó un programa práctico al constatar las dificultades de los jóvenes que emigraban al exterior sin oficio ni herramientas laborales. ● Confección industrial: Capacitación en el manejo de máquinas industriales para ropa, orientada a brindar destreza técnica y práctica de taller. ● Cocina: Formación culinaria práctica abierta tanto a hombres como a mujeres, útil para el autoempleo y el trabajo en servicios de alimentación. ● Mecánica básica: Aprendizaje fundamental de mantenimiento y reparaciones sencillas, de aplicación directa en el entorno rural."
+        },
+        {
+          "type": "paragraph",
+          "text": "Alcance en Pocona y precisión sobre los colegios De acuerdo con lo reportado en la cobertura, esta línea de formación técnica ha ido creciendo en el Municipio de Pocona y se vincula en el calendario del aniversario con los incentivos previstos para el Bachillerato Técnico Humanístico (BTH) en la documentación oficial de la municipalidad."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sin embargo, en los registros oficiales revisados hasta el momento (PRESENTACION.docx) y las bases públicas del Subsistema de Educación Regular, no figura un detalle verificado que especifique en qué colegios exactos de Pocona se imparten actualmente cada uno de estos tres talleres."
+        },
+        {
+          "type": "paragraph",
+          "text": "Aunque el Ministerio de Educación (a través del SEIE) registra al municipio dentro de las estadísticas generales del Bachillerato Técnico Humanístico (BTH), y existen antecedentes de capacitación en el área —como el proyecto social ‘Pocona’ impulsado por la Casa del Estudiante y las Hermanas Mercedarias de la Caridad en corte y confección—, la nómina concreta de unidades educativas para los talleres promovidos por el Lic. Cano Franco no está detallada formalmente. Mantener esa distinción permite informar con el máximo rigor periodístico y evitar atribuir sedes escolares sin confirmación documental directa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Futsal, canchas y juventud: el deporte como punto de encuentro en los cinco distritos de Pocona La premiación del campeonato de futsal en el 120 aniversario y la participación estudiantil ponen en primer plano el rol de los jóvenes en Pocona. — Sostener espacios deportivos y evitar el desarraigo juvenil marcan el desafío en los distritos."
+        },
+        {
+          "type": "paragraph",
+          "text": "En las comunidades y centros poblados del Municipio de Pocona, la cancha y los encuentros deportivos cumplen una función que va más allá de la competencia física: reúnen a jóvenes, familias y delegaciones de distintos distritos en torno a la convivencia, la identidad local y el sentido de pertenencia. Al conmemorarse los 120 años de creación municipal, el deporte juvenil dialoga con los retos cotidianos de una nueva generación que busca oportunidades para crecer y proyectarse."
+        },
+        {
+          "type": "paragraph",
+          "text": "El campeonato de futsal y la agenda del aniversario Dentro del programa conmemorativo de los 120 años de Pocona — organizado por el Gobierno Autónomo Municipal de Pocona para el sábado 21 y domingo 22 de noviembre de 2026, con coordinación general vinculada a la Dirección de Desarrollo Humano, Cultura y Turismo a cargo del Lic. Wilber Cano Franco—, el deporte ocupa un lugar visible en la jornada central del domingo 22 de noviembre."
+        },
+        {
+          "type": "paragraph",
+          "text": "En ese marco, la entrega de premios a los equipos ganadores del campeonato de futsal se suma a los actos cívicos y escolares —como el desfile de unidades educativas, la demostración de bandas estudiantiles y la entrega de incentivos educativos y del Bachillerato Técnico Humanístico—, convirtiendo la celebración en un espacio de encuentro para la juventud del municipio. LOS TRES TALLERES DEL PROGRAMA Confección industrial: Práctica en máquinas industriales para confección de ropa. Cocina: Formación culinaria práctica para hombres y mujeres de los últimos años de colegio."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mecánica básica: Nociones y prácticas básicas de mantenimiento mecánico. Impulsor pedagógico: Lic. Wilber Cano Franco (Licenciado en Pedagogía, ex Director Distrital de Educación y actual Director de Desarrollo Humano, Cultura y Turismo de Pocona). Nota de verificación: Pocona cuenta con registro nacional en el BTH (SEIE) y antecedentes locales (como el taller de corte y confección de la Casa del Estudiante / Mercedarias), pero no consta en la documentación pública revisada la lista exacta de colegios donde se aplican actualmente los tres talleres del Lic. Cano Franco. Fuentes: Lic."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wilder Cano y documento oficial PRESENTACION.docx (GAM Pocona). DEPORTE Y JUVENTUD • 120 AÑOS DE POCONA Foto: National Geographic - Víctor Leopoldo Silva Gonzales. Juventud rural, colegios y arraigo comunitario La presencia activa de adolescentes y jóvenes en los actos del aniversario y en las canchas locales convive con realidades exigentes en el área rural."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tal como se ha evidenciado en la cobertura periodística del municipio —incluida la mirada sobre estudiantes de último año de secundaria y la situación de quienes emigran en busca de sustento—, la juventud pocoñeña enfrenta con frecuencia la disyuntiva entre permanecer en su comunidad o trasladarse hacia centros urbanos o al exterior. Por ello, el deporte comunitario adquiere un valor formativo y social: ofrece espacios sanos de integración, fortalece el trabajo en equipo y acompaña los procesos escolares y técnicos que buscan brindar herramientas concretas a las nuevas generaciones."
+        },
+        {
+          "type": "paragraph",
+          "text": "Canchas, encuentro vecinal y proyección futura En la vida cotidiana de Pocona, las canchas barriales, escolares y comunales —junto a espacios centrales como la cancha de la Plaza Quewiñal— funcionan como puntos de reunión para torneos, actividades culturales y jornadas comunitarias en los cinco distritos."
+        },
+        {
+          "type": "paragraph",
+          "text": "A 120 años de vida municipal, el reto para el municipio y sus comunidades consiste en mantener en buen estado esos escenarios deportivos, ampliar la participación de varones y mujeres en las disciplinas locales y acompañar el entusiasmo deportivo de la juventud con oportunidades reales de desarrollo en su propia tierra. CLAVES DE DEPORTE Y JUVENTUD Hito del aniversario: Entrega de premios a los equipos ganadores del campeonato de futsal durante la jornada del 22 de noviembre de 2026 (según PRESENTACION.docx)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Entorno estudiantil: Articulación con el desfile escolar, bandas estudiantiles e incentivos del Bachillerato Técnico Humanístico. Desafío juvenil: Acompañar a los jóvenes de los cinco distritos para fortalecer el arraigo y las oportunidades locales. Fuentes: Documento oficial PRESENTACION.docx (GAM Pocona) y cobertura de Periodismo Digital 1 (UMSS)."
+        }
+      ],
+      "media": [
+        {
+          "path": "/images/pocona/page-16-x130.webp",
+          "alt_text": "Imagen de Pocona en la edición La Sansi, página 16.",
+          "caption": "La Sansi en Pocona · 120 años"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "slug": "guia-practica-y-biodiversidad-recursos-locales-para-conocer-pocona",
+      "title": "Guía práctica y biodiversidad: recursos locales para conocer Pocona",
+      "subtitle": null,
+      "excerpt": "Una guía para descubrir Incallajta, los paisajes, la producción y la biodiversidad del municipio.",
+      "category": "patrimonio",
+      "category_name": "Patrimonio",
+      "format": "guide",
+      "language": "es",
+      "page_start": 17,
+      "page_end": 17,
+      "display_order": 16,
+      "is_featured": false,
+      "published_at": "2026-11-22T12:00:00-04:00",
+      "date": "Noviembre de 2026",
+      "date_time": "2026-11-22",
+      "reading_time": 6,
+      "image": "/images/pocona/page-17-x137.webp",
+      "image_alt": "Imagen de Pocona en la edición La Sansi, página 17.",
+      "image_credit": "La Sansi · Comunicación Social UMSS · 2026",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Entre la memoria histórica y la fisonomía contemporánea del Templo San Francisco de Asís y la Plaza Quewiñal, las calles tradicionales muestran el valor de su trazado y el desgaste físico de sus viviendas. — El paisaje de valle y montaña acompaña una transformación urbana que exige equilibrio patrimonial. A 140 kilómetros de la ciudad de Cochabamba, el centro poblado de Pocona conserva en su trazado urbano la huella de etapas muy distintas de su historia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Caminar por sus calles empedradas bajo un cielo despejado y con las laderas montañosas de fondo permite leer no solo la antigüedad de su núcleo fundacional, sino también las tensiones cotidianas que atraviesan su arquitectura en este 120 aniversario."
+        },
+        {
+          "type": "paragraph",
+          "text": "SERVICIO AL VISITANTE • RUTAS Y MOVILIDAD EN POCONA Cómo llegar y moverse por Pocona: paradas, tarifas actualizadas y condiciones de estadía en el territorio Desde Cochabamba parten buses y taxis hacia los cinco distritos con frecuencias acotadas. — El tramo Monte Punku–Sehuencas actualiza su pasaje a Bs 30 mientras la falta de hospedaje exige planificar el retorno."
+        },
+        {
+          "type": "paragraph",
+          "text": "Planificar un viaje hacia el Municipio de Pocona o desplazarse entre sus cinco distritos —ubicados en un arco de entre 117 y 144 kilómetros desde la ciudad de Cochabamba— exige conocer con precisión las paradas de transporte interprovincial, las frecuencias reales de salida y las condiciones logísticas de cada localidad."
+        },
+        {
+          "type": "paragraph",
+          "text": "SALIDAS DESDE COCHABAMBA Y FRECUENCIAS REALES De acuerdo con lo verificado en terreno en la terminal de salida del Sindicato de Autotransporte Mixto Conda, ubicada en la calle Moxos casi avenida 6 de Agosto de la ciudad de Cochabamba, el transporte público hacia Conda Baja (distrito situado a 144 km de la capital departamental) opera con dos frecuencias diarias fijas: a las 10:00 y a las 12:00 del mediodía, con un pasaje de 40 bolivianos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asimismo, las referencias de conectividad vial del municipio registran paradas de transporte interprovincial en la zona de la calle Manuripi esquina avenida República para los tramos hacia la capital histórica de Pocona (140 km), Chimboata (130 km) y el acceso a Incallajta en el distrito de Chillijchi (120 km), además de Huayapacha (117 km) sobre la ruta troncal."
+        },
+        {
+          "type": "paragraph",
+          "text": "TRAMOS INTERCOMUNALES Y TARIFA ACTUALIZADA A SEHUENCAS Para los desplazamientos internos entre la carretera antigua a Santa Cruz y las zonas de bosque nublado y senderos naturales del municipio, el tramo de conexión entre Monte Punku y Sehuencas —de 27 kilómetros sobre Calles de piedra, adobe y teja: el retrato urbano ARQUITECTURA Y PAISAJE URBANO • CENTRO POBLADO DE POCONA de Pocona a sus 120 años Memoria histórica y corazón cívico del pueblo De acuerdo con los antecedentes históricos registrados en el documento institucional del Gobierno Autónomo Municipal de Pocona, la presencia colonial en este territorio se vincula con la labor de misioneros franciscanos entre los años 1535 y 1577, etapa a la que se remonta el origen histórico del Templo de San Francisco de Asís —escenario que en el calendario del aniversario recibe la misa de tedeum— y la articulación del entorno cívico en torno a la Plaza Quewiñal, donde se concentran la iza de la bandera, la elección de la Ñusta y las veladas culturales."
+        },
+        {
+          "type": "paragraph",
+          "text": "A ese núcleo histórico se sumó la A 120 años de creación municipal, el retrato urbano de Pocona plantea una reflexión necesaria sobre el cuidado del entorno construido: cómo conservar la armonía visual de sus calles, techos de teja y muros tradicionales sin frenar la renovación de sus espacios públicos ni la mejora de las condiciones de vida de sus familias."
+        },
+        {
+          "type": "paragraph",
+          "text": "Proteger el carácter histórico del centro poblado —integrando en armonía la vida cívica del Templo San Francisco de Asís y la Plaza Quewiñal con las calles tradicionales— es parte del legado material que define a Pocona frente a los visitantes y a las generaciones venideras. Foto: redacción camino de tierra— registra una tarifa actualizada de 30 bolivianos (frente a los 25 bolivianos consignados en folletería turística de años anteriores)."
+        },
+        {
+          "type": "paragraph",
+          "text": "En Monte Punku funciona además la sede administrativa actual del Gobierno Autónomo Municipal de Pocona (Mercado Monte Puncu), punto de referencia institucional para coordinar visitas oficiales y consultas en el teléfono fijo 4413-6319."
+        },
+        {
+          "type": "paragraph",
+          "text": "ESTADÍA, ALIMENTACIÓN Y RETORNOS EN EL DÍA La cobertura en terreno permitió constatar dos condiciones clave para quienes viajan por actividades cívicas, feriales o de investigación: ● Horarios de retorno: En distritos como Conda Baja el último bus público de retorno hacia Cochabamba sale a las 13:30, por lo que cualquier actividad vespertina requiere movilidad particular o coordinación previa de transporte. ● Alojamiento y alimentación: En localidades como Conda Baja no existe oferta de hospedaje permanente disponible y la oferta gastronómica cotidiana es acotada, concentrándose en fruta fresca de los huertos locales y preparación tradicional de pescado de río («pescado gato» o bagre), además de puestos eventuales durante jornadas feriales."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vista panorámica del caserío de Pocona - Foto CR luchoxbolivia. reconstitución municipal del 22 de noviembre de 1906 y los marcos legales de 1919 que consolidaron a Pocona como tercera sección de la Provincia Carrasco, dándole un perfil que combina memoria histórica, vida sindical y actividad comercial."
+        },
+        {
+          "type": "paragraph",
+          "text": "Las calles de adobe y piedra frente al paisaje El recorrido visual por las calles del centro poblado de Pocona revela una fisonomía urbana marcada por muros gruesos de adobe asentados sobre bases de piedra, revoques encalados, puertas de madera y cubiertas inclinadas de teja de barro que rematan en el horizonte contra las serranías."
+        },
+        {
+          "type": "paragraph",
+          "text": "A lo largo de estas vías tradicionales, el empedrado de canto rodado —con tramos donde asoma vegetación silvestre entre las piedras— guía la mirada hacia el fondo montañoso y hacia el tránsito cotidiano de vehículos, construyendo una imagen serena y de fuerte identidad rural. Desgaste estructural y renovación arquitectónica Sin embargo, una mirada atenta a las fachadas y cubiertas evidencia el paso del tiempo y la falta de mantenimiento en varios inmuebles tradicionales."
+        },
+        {
+          "type": "paragraph",
+          "text": "En distintos sectores del casco urbano se observan cubiertas de teja intervenidas de forma provisional con lonas plásticas azules sobre cañahueca o estructuras RUTAS, PARADAS Y TARIFAS VERIFICADAS RECOMENDACIONES PARA VISITANTES Y DELEGACIONES Planificar el retorno el mismo día: Si viaja en transporte público hacia distritos interiores como Conda Baja, considere que la última salida de retorno parte a las 13:30. Confirmar hospedaje con anticipación: Ante la ausencia de alojamientos permanentes en varios distritos rurales, las delegaciones deben coordinar estadía previa o pernoctar en núcleos sobre la carretera troncal."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prever efectivo en moneda nacional: Tanto los pasajes intercomunales como las compras directas en ferias agroproductivas y puestos de comida operan exclusivamente en efectivo. Fuentes: Cobertura en terreno y actualización tarifaria de Horst Brun; datos territoriales e institucionales de PRESENTACION.docx (GAM Pocona). expuestas, mientras los muros encalados muestran humedad, fisuras y desgaste en sus bases, y las paredes de adobe a la vista exhiben erosión en aleros y bordes superiores junto a la calzada empedrada."
+        },
+        {
+          "type": "paragraph",
+          "text": "En contraste directo con ese deterioro, la transformación constructiva del pueblo queda patente tanto en las edificaciones recientes de ladrillo y cemento levantadas entre las casonas antiguas como en la propia fisonomía actual del Templo San Francisco de Asís: una construcción contemporánea de líneas geométricas, fachada de ladrillo visto enmarcado en hormigón blanco, torre campanario esbelta y amplia gradería de acceso, que sustituyó la antigua estética colonial por una arquitectura moderna."
+        },
+        {
+          "type": "paragraph",
+          "text": "Resguardar la identidad urbana en el aniversario CLAVES DEL ENTORNO URBANO Y PATRIMONIAL Distancia desde Cochabamba: 140 km hasta el distrito de Pocona (según PRESENTACION. docx). Hitos del centro urbano: Templo de San Francisco de Asís (hoy con edificación contemporánea de ladrillo visto y hormigón blanco) y Plaza Quewiñal, ejes del aniversario del 21 y 22 de noviembre. Materialidad tradicional: Muros de adobe sobre zócalo de piedra, revoques claros y cubiertas de teja de barro enmarcadas por las montañas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Contraste y conservación: Convivencia entre viviendas antiguas con desgaste en muros y cubiertas y construcciones contemporáneas de cemento y ladrillo. Fuentes: Documento oficial PRESENTACION.docx (GAM Pocona) y registro fotográfico del centro poblado de Pocona."
+        }
+      ],
+      "media": [
+        {
+          "path": "/images/pocona/page-17-x140.webp",
+          "alt_text": "Imagen de Pocona en la edición La Sansi, página 17.",
+          "caption": "La Sansi en Pocona · 120 años"
+        },
+        {
+          "path": "/images/pocona/page-17-x139.webp",
+          "alt_text": "Imagen de Pocona en la edición La Sansi, página 17.",
+          "caption": "La Sansi en Pocona · 120 años"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "slug": "cierre-y-mancheta-la-sansi-en-pocona",
+      "title": "Cierre y mancheta: La Sansi en Pocona",
+      "subtitle": null,
+      "excerpt": "Ficha técnica, créditos y cierre de la edición conmemorativa por los 120 años de Pocona.",
+      "category": "editorial",
+      "category_name": "Editorial",
+      "format": "editorial",
+      "language": "es",
+      "page_start": 18,
+      "page_end": 18,
+      "display_order": 17,
+      "is_featured": false,
+      "published_at": "2026-11-22T12:00:00-04:00",
+      "date": "Noviembre de 2026",
+      "date_time": "2026-11-22",
+      "reading_time": 5,
+      "image": "/images/pocona/page-18-x147.webp",
+      "image_alt": "Imagen de Pocona en la edición La Sansi, página 18.",
+      "image_credit": "La Sansi · Comunicación Social UMSS · 2026",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Sehuencas, Larimarca y Uma Jalanta: el corredor de biodiversidad y bosque nublado que resguarda Pocona Caída de agua en el corredor natural de Sehuencas. Foto: GAM Pocona. Flor roja del ceibo (chillijchi), para la cocina tradicional. Foto Sabores de Bolivia. Desde los 27 kilómetros de camino rural entre Monte Punku y Sehuencas hasta las cataratas de Larimarca, Inti Wasi y Uma Jalanta en Aya Uma, el municipio articula pisos ecológicos únicos. — El ordenamiento turístico y el transporte buscan proteger su fragilidad ambiental."
+        },
+        {
+          "type": "paragraph",
+          "text": "Más allá de su patrimonio arqueológico incaico y de su casco histórico, el Municipio de Pocona alberga una transición geográfica y ecológica singular en la Provincia Carrasco. En pocos kilómetros de recorrido, su territorio desciende desde las serranías y valles agrícolas de altura hasta los bosques nublados y caídas de agua que alimentan las cuencas de la región, configurando un corredor natural clave en este 120 aniversario municipal."
+        },
+        {
+          "type": "paragraph",
+          "text": "De los valles secos al bosque nublado de Sehuencas Uno de los ejes naturales más emblemáticos de la jurisdicción es el acceso hacia Sehuencas, en el sector de transición hacia los yungas de Vandiola y Arepucho. El ingreso desde el eje carretero de Monte Punku comprende un tramo de 27 kilómetros sobre camino de tierra —cuyo pasaje actualizado en transporte rural se sitúa en 30 bolivianos—, permitiendo adentrarse en quebradas húmedas, cursos de agua cristalina y vegetación característica de bosque nublado."
+        },
+        {
+          "type": "paragraph",
+          "text": "Esta diversidad de pisos altitudinales convierte al territorio pocoñeño en un espacio de alto valor ambiental donde conviven zonas productivas de papa y trigo en las partes altas con ecosistemas húmedos de montaña."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cataratas y caídas de agua en el distrito de Conda MEDIO AMBIENTE Y BIODIVERSIDAD • CIRCUITOS NATURALES DE POCONA En el sector sur del municipio, dentro de la jurisdicción de Conda, la cobertura en terreno permitió documentar otros atractivos naturales de gran potencial paisajístico y ecológico: las cataratas de Larimarca, el entorno de Inti Wasi y las caídas de agua de Uma Jalanta, ubicadas en la zona de Aya Uma."
+        },
+        {
+          "type": "paragraph",
+          "text": "Según explicó en entrevista el exsubalcalde de Conda Baja, Gerardo Jiménez Piérola, la puesta en valor de estos sitios requiere articular esfuerzos entre las comunidades locales y el Gobierno Autónomo Municipal de Pocona para asegurar senderos seguros, mantenimiento básico y preservación de las fuentes de agua. Conservación ambiental y acceso regulado en los 120 años Al cumplirse 120 años de creación municipal este 22 de noviembre de 2026, el principal desafío ambiental para Pocona consiste en evitar que la apertura turística deteriore ecosistemas frágiles."
+        },
+        {
+          "type": "paragraph",
+          "text": "El ordenamiento institucional mediante el cual la municipalidad asumió la gestión directa de los espacios turísticos estratégicos apunta precisamente a regular el flujo de visitantes, proteger la biodiversidad nativa y vincular la conservación natural con el desarrollo sostenible de los cinco distritos. GUÍA DE CIRCUITOS NATURALES DE POCONA Sehuencas: Acceso de 27 km por camino de tierra desde Monte Punku; pasaje actualizado de Bs 30 en transporte local. Cataratas de Larimarca: Atractivo hídrico y paisajístico en el entorno del distrito de Conda."
+        },
+        {
+          "type": "paragraph",
+          "text": "Inti Wasi y Uma Jalanta: Circuitos naturales y caídas de agua situados en la zona de Aya Uma. Ecorregiones articuladas: Valles agrícolas de altura, cabeceras de cuenca y bosque nublado hacia Monte Punku – Yungas de Vandiola y Arepucho. Fuentes: Documento oficial PRESENTACION.docx (GAM Pocona) y cobertura en terreno de Periodismo Digital 1 (UMSS)."
+        },
+        {
+          "type": "paragraph",
+          "text": "IDENTIDAD Y MEMORIA CULINARIA • SABORES DE LOS VALLES Fritos de chillijchi: el sabor estacional de la flor del ceibo que guarda la memoria de los valles En los valles cochabambinos y en comunidades de Pocona —donde el propio distrito de Chillijchi lleva el nombre quechua de este árbol nativo—, la floración del ceibo marca mucho más que un cambio de paisaje: anuncia el regreso de una preparación sencilla, hogareña y profundamente ligada a la memoria afectiva de varias generaciones."
+        },
+        {
+          "type": "paragraph",
+          "text": "Los fritos o torrejas de chillijchi transforman los pétalos rojos de esta flor en un bocado tradicional que forma parte del recetario popular de la región. A diferencia de los platos festivos de elaboración extensa, los fritos de chillijchi nacen de la cocina cotidiana y de temporada."
+        },
+        {
+          "type": "paragraph",
+          "text": "Para su preparación, las flores frescas se limpian retirando los estambres y se Cierre editorial: Doce décadas de memoria viva y mirada universitaria Al cumplirse 120 años de creación del Municipio de Pocona (22 de noviembre de 1906 – 2026), esta edición especial de reúne el trabajo periodístico realizado a lo largo de sus cinco distritos: memoria histórica, patrimonio arqueológico y arquitectónico, producción agrícola, gestión municipal, juventud, migración y organización comunitaria. Cada reportaje, crónica y guía de servicio nació de recorridos en territorio, entrevistas directas con pobladores, autoridades y unidades educativas, y verificación documental."
+        },
+        {
+          "type": "paragraph",
+          "text": "El objetivo de este suplemento no EDICIÓN CONMEMORATIVA • 120 AÑOS DE POCONA (1906 – 2026) MANCHETA UNIVERSITARIA pasan por un batido ligero de huevo y harina —a veces acompañado de cebolla verde picada o una pizca de sal y condimentos suaves— antes de dorarse en sartén hasta quedar crujientes por fuera y tiernas por dentro. Suelen servirse acompañados de papa cocida, mote o ensalada fresca de temporada."
+        },
+        {
+          "type": "paragraph",
+          "text": "Más allá de su sencillez, esta preparación sintetiza la relación entre territorio, flora nativa y cultura alimentaria en los valles de Cochabamba: aprovechar con ingenio lo que el entorno ofrece en cada época del año y mantener vivos sabores que evocan la mesa familiar y la identidad rural. Crédito de referencia culinaria y archivo gráfico: Recetario tradicional de los valles de Cochabamba / Referencia visual: Sabores de Bolivia Fritos o torrejas de chillijchi, preparación casera."
+        },
+        {
+          "type": "paragraph",
+          "text": "Foto: Sabores de Bolivia es únicamente registrar una fecha conmemorativa, sino dejar una lectura cercana sobre los desafíos cotidianos de quienes sostienen la tierra, preservan su identidad y proyectan el futuro del municipio desde sus comunidades. Agradecemos a las vecinas y vecinos de Pocona, a sus organizaciones sociales, docentes, estudiantes e instituciones locales por abrir sus puertas y compartir sus historias con el equipo universitario."
+        },
+        {
+          "type": "paragraph",
+          "text": "Desde las aulas de la Universidad Mayor de San Simón, este ejercicio de periodismo de terreno reafirma el compromiso de investigar con rigor, escuchar con respeto y narrar el territorio con responsabilidad pública."
+        }
+      ],
+      "media": [
+        {
+          "path": "/images/pocona/page-18-x146.webp",
+          "alt_text": "Imagen de Pocona en la edición La Sansi, página 18.",
+          "caption": "La Sansi en Pocona · 120 años"
+        },
+        {
+          "path": "/images/pocona/page-18-x148.webp",
+          "alt_text": "Imagen de Pocona en la edición La Sansi, página 18.",
+          "caption": "La Sansi en Pocona · 120 años"
+        },
+        {
+          "path": "/images/pocona/page-18-x145.webp",
+          "alt_text": "Imagen de Pocona en la edición La Sansi, página 18.",
+          "caption": "La Sansi en Pocona · 120 años"
+        }
+      ]
+    }
+  ],
+  "source_pdf": "PERIODICO UMSS_POCONA.pdf",
+  "media_count": 35
+}
